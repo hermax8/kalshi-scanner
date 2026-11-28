@@ -1,12 +1,12 @@
 {
-  "time": "2026-11-28T19:00:59Z",
+  "time": "2026-11-28T23:01:00Z",
   "kalshi_series": {
-    "KXEPLGAME": 31,
+    "KXEPLGAME": 30,
     "KXUCLGAME": 18,
-    "KXLALIGAGAME": 25,
-    "KXSERIEAGAME": 21,
-    "KXBUNDESLIGAGAME": 19,
-    "KXLIGUE1GAME": 21,
+    "KXLALIGAGAME": 23,
+    "KXSERIEAGAME": 20,
+    "KXBUNDESLIGAGAME": 18,
+    "KXLIGUE1GAME": 17,
     "KXATPMATCH": 0,
     "KXWTAMATCH": 0,
     "KXNBAGAME": 31,
@@ -14,58 +14,61 @@
   },
   "errors": [],
   "unmatched": [
-    "Orlando vs Detroit (2026-11-29) ≠ Washington Wizards vs Orlando Magic",
-    "Los Angeles L vs Houston (2026-11-30) ≠ Houston Rockets vs Philadelphia 76ers",
-    "Oklahoma City vs Brooklyn (2026-11-30) ≠ Milwaukee Bucks vs Oklahoma City Thunder",
-    "San Antonio vs Milwaukee (2026-11-30) ≠ Milwaukee Bucks vs Oklahoma City Thunder"
+    "Aston Villa vs Crystal Palace (2026-12-05) ≠ Villarreal CF vs Real Sociedad San Sebastian",
+    "Manchester United vs Coventry (2026-12-05) ≠ Leeds United vs Ipswich Town",
+    "Aston Villa vs PSG (2026-12-08) ≠ Sevilla FC vs Malaga CF",
+    "Vallecano vs Bilbao (2026-12-09) ≠ PSV Eindhoven vs Atletico Madrid",
+    "Augsburg vs FC Köln (2026-12-05) ≠ FC Augsburg vs 1. FC Cologne"
   ],
-  "matched": 21,
-  "fixtures": 26,
-  "opportunities": 1,
-  "kalshi_events": 166,
+  "matched": 69,
+  "fixtures": 70,
+  "opportunities": 0,
+  "kalshi_events": 157,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "34",
-    "132",
-    "138"
+    "17",
+    "7",
+    "8",
+    "23",
+    "35"
   ],
   "fixture_sample": {
-    "fixtureId": "id1000003472036316",
-    "participant1Id": 1662,
-    "participant2Id": 1659,
+    "fixtureId": "id1000002371945442",
+    "participant1Id": 2695,
+    "participant2Id": 2693,
     "sportId": 10,
-    "tournamentId": 34,
-    "seasonId": 140780,
+    "tournamentId": 23,
+    "seasonId": 140782,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-11-28T19:45:00.000Z",
+    "startTime": "2026-11-29T11:30:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-11-25T23:18:08.635Z",
+    "updatedAt": "2026-11-26T09:54:07.590Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "10242",
-      "10823",
-      "106157",
-      "101689",
-      "10926",
-      "101878",
-      "106153",
-      "101074",
-      "102210",
-      "102250"
+      "105277",
+      "105313",
+      "106339",
+      "101882",
+      "102074",
+      "105237",
+      "105317",
+      "105373",
+      "105333",
+      "101376"
     ]
   },
-  "oddspapi_used_this_month": 25,
+  "oddspapi_used_this_month": 26,
   "best_arb": {
-    "match": "Indiana vs Chicago",
-    "margin": 0.0136,
+    "match": "Barcelona vs Celta Vigo",
+    "margin": -0.0158,
     "legs": [
-      "Kalshi OUI « Chicago » à 0.49 $",
-      "bet365 « Indiana » @ 2.13"
+      "Kalshi NON « Celta Vigo » à 0.96 $",
+      "Kalshi OUI « Celta Vigo » à 0.05 $"
     ]
   },
-  "sans_cotes": 27
+  "sans_cotes": 35
 }
