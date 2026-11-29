@@ -1,74 +1,69 @@
 {
-  "time": "2026-11-28T23:01:00Z",
+  "time": "2026-11-29T03:00:57Z",
   "kalshi_series": {
-    "KXEPLGAME": 30,
+    "KXEPLGAME": 35,
     "KXUCLGAME": 18,
-    "KXLALIGAGAME": 23,
-    "KXSERIEAGAME": 20,
-    "KXBUNDESLIGAGAME": 18,
-    "KXLIGUE1GAME": 17,
+    "KXLALIGAGAME": 27,
+    "KXSERIEAGAME": 24,
+    "KXBUNDESLIGAGAME": 21,
+    "KXLIGUE1GAME": 20,
     "KXATPMATCH": 0,
     "KXWTAMATCH": 0,
-    "KXNBAGAME": 31,
+    "KXNBAGAME": 39,
     "KXEUROLEAGUEGAME": 0
   },
   "errors": [],
   "unmatched": [
-    "Aston Villa vs Crystal Palace (2026-12-05) ≠ Villarreal CF vs Real Sociedad San Sebastian",
-    "Manchester United vs Coventry (2026-12-05) ≠ Leeds United vs Ipswich Town",
-    "Aston Villa vs PSG (2026-12-08) ≠ Sevilla FC vs Malaga CF",
-    "Vallecano vs Bilbao (2026-12-09) ≠ PSV Eindhoven vs Atletico Madrid",
-    "Augsburg vs FC Köln (2026-12-05) ≠ FC Augsburg vs 1. FC Cologne"
+    "Boston vs Dallas (2026-11-30) ≠ San Antonio Spurs vs Boston Celtics",
+    "San Antonio vs Milwaukee (2026-11-30) ≠ San Antonio Spurs vs Boston Celtics"
   ],
-  "matched": 69,
-  "fixtures": 70,
+  "matched": 14,
+  "fixtures": 23,
   "opportunities": 0,
-  "kalshi_events": 157,
+  "kalshi_events": 184,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "17",
-    "7",
-    "8",
-    "23",
-    "35"
+    "34",
+    "132",
+    "138"
   ],
   "fixture_sample": {
-    "fixtureId": "id1000002371945442",
-    "participant1Id": 2695,
-    "participant2Id": 2693,
+    "fixtureId": "id1000003472036312",
+    "participant1Id": 1646,
+    "participant2Id": 1641,
     "sportId": 10,
-    "tournamentId": 23,
-    "seasonId": 140782,
+    "tournamentId": 34,
+    "seasonId": 140780,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-11-29T11:30:00.000Z",
+    "startTime": "2026-11-29T14:00:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-11-26T09:54:07.590Z",
+    "updatedAt": "2026-11-26T09:54:07.705Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "105277",
-      "105313",
-      "106339",
-      "101882",
-      "102074",
-      "105237",
-      "105317",
-      "105373",
-      "105333",
-      "101376"
+      "101",
+      "10280",
+      "1078",
+      "102228",
+      "102250",
+      "102252",
+      "10336",
+      "101919",
+      "102146",
+      "102191"
     ]
   },
-  "oddspapi_used_this_month": 26,
+  "oddspapi_used_this_month": 27,
   "best_arb": {
-    "match": "Barcelona vs Celta Vigo",
-    "margin": -0.0158,
+    "match": "Toulouse vs PSG",
+    "margin": -0.0302,
     "legs": [
-      "Kalshi NON « Celta Vigo » à 0.96 $",
-      "Kalshi OUI « Celta Vigo » à 0.05 $"
+      "Kalshi NON « Tie » à 0.82 $",
+      "Kalshi OUI « Tie » à 0.19 $"
     ]
   },
-  "sans_cotes": 35
+  "sans_cotes": 43
 }
