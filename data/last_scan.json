@@ -1,5 +1,5 @@
 {
-  "time": "2026-11-29T03:00:57Z",
+  "time": "2026-11-29T07:00:58Z",
   "kalshi_series": {
     "KXEPLGAME": 35,
     "KXUCLGAME": 18,
@@ -9,61 +9,64 @@
     "KXLIGUE1GAME": 20,
     "KXATPMATCH": 0,
     "KXWTAMATCH": 0,
-    "KXNBAGAME": 39,
+    "KXNBAGAME": 37,
     "KXEUROLEAGUEGAME": 0
   },
   "errors": [],
   "unmatched": [
-    "Boston vs Dallas (2026-11-30) ≠ San Antonio Spurs vs Boston Celtics",
-    "San Antonio vs Milwaukee (2026-11-30) ≠ San Antonio Spurs vs Boston Celtics"
+    "Aston Villa vs PSG (2026-12-08) ≠ Sevilla FC vs Malaga CF",
+    "Vallecano vs Bilbao (2026-12-09) ≠ PSV Eindhoven vs Atletico Madrid",
+    "Augsburg vs FC Köln (2026-12-05) ≠ FC Augsburg vs 1. FC Cologne"
   ],
-  "matched": 14,
-  "fixtures": 23,
+  "matched": 78,
+  "fixtures": 79,
   "opportunities": 0,
-  "kalshi_events": 184,
+  "kalshi_events": 182,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "34",
-    "132",
-    "138"
+    "17",
+    "7",
+    "8",
+    "23",
+    "35"
   ],
   "fixture_sample": {
-    "fixtureId": "id1000003472036312",
-    "participant1Id": 1646,
-    "participant2Id": 1641,
+    "fixtureId": "id1000002371945442",
+    "participant1Id": 2695,
+    "participant2Id": 2693,
     "sportId": 10,
-    "tournamentId": 34,
-    "seasonId": 140780,
+    "tournamentId": 23,
+    "seasonId": 140782,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-11-29T14:00:00.000Z",
+    "startTime": "2026-11-29T11:30:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-11-26T09:54:07.705Z",
+    "updatedAt": "2026-11-26T09:54:07.590Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "101",
       "10280",
-      "1078",
-      "102228",
-      "102250",
-      "102252",
-      "10336",
-      "101919",
-      "102146",
-      "102191"
+      "10211",
+      "106165",
+      "101436",
+      "101685",
+      "102050",
+      "107017",
+      "101846",
+      "101235",
+      "101"
     ]
   },
-  "oddspapi_used_this_month": 27,
+  "oddspapi_used_this_month": 28,
   "best_arb": {
-    "match": "Toulouse vs PSG",
-    "margin": -0.0302,
+    "match": "Roma vs Monza",
+    "margin": -0.0182,
     "legs": [
-      "Kalshi NON « Tie » à 0.82 $",
-      "Kalshi OUI « Tie » à 0.19 $"
+      "Kalshi NON « Monza » à 0.94 $",
+      "Kalshi OUI « Monza » à 0.07 $"
     ]
   },
-  "sans_cotes": 43
+  "sans_cotes": 44
 }
