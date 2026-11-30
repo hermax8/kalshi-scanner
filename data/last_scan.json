@@ -1,5 +1,5 @@
 {
-  "time": "2026-11-30T07:01:02Z",
+  "time": "2026-11-30T11:01:14Z",
   "kalshi_series": {
     "KXEPLGAME": 30,
     "KXUCLGAME": 18,
@@ -14,68 +14,62 @@
   },
   "errors": [],
   "unmatched": [
-    "Crystal Palace vs Manchester United (2026-12-13) ≠ Ipswich Town vs Newcastle United / Liverpool FC vs Leeds United",
-    "Aston Villa vs PSG (2026-12-08) ≠ Sevilla FC vs Malaga CF",
-    "Vallecano vs Bilbao (2026-12-09) ≠ PSV Eindhoven vs Atletico Madrid",
-    "Elche vs Sevilla (2026-12-11) ≠ US Lecce vs Sassuolo Calcio",
-    "Villarreal vs Vallecano (2026-12-12) ≠ Atletico Madrid vs Valencia CF / Coventry City vs Aston Villa",
-    "Malaga vs Barcelona (2026-12-12) ≠ Arsenal FC vs AFC Bournemouth",
-    "Cagliari vs Venezia (2026-12-12) ≠ Atletico Madrid vs Valencia CF",
-    "Como vs Bologna (2026-12-12) ≠ 1. FC Cologne vs RB Leipzig",
-    "Augsburg vs FC Köln (2026-12-05) ≠ FC Augsburg vs 1. FC Cologne",
-    "Hamburg vs Schalke (2026-12-11) ≠ Borussia Dortmund vs FC Augsburg",
-    "FC Köln vs Leipzig (2026-12-12) ≠ 1. FC Cologne vs RB Leipzig",
-    "Mainz vs Freiburg (2026-12-13) ≠ SSC Napoli vs AC Milan / Juventus Turin vs AC Monza"
+    "Toronto vs Houston (2026-12-01) ≠ Houston Rockets vs Los Angeles Lakers",
+    "Los Angeles C vs Phoenix (2026-12-01) ≠ Houston Rockets vs Los Angeles Lakers",
+    "Denver vs Philadelphia (2026-12-02) ≠ Detroit Pistons vs Denver Nuggets",
+    "Memphis vs Detroit (2026-12-02) ≠ Detroit Pistons vs Denver Nuggets",
+    "Charlotte vs Boston (2026-12-02) ≠ Dallas Mavericks vs Boston Celtics",
+    "Los Angeles L vs New Orleans (2026-12-02) ≠ Houston Rockets vs Los Angeles Lakers",
+    "Orlando vs Dallas (2026-12-02) ≠ Dallas Mavericks vs Boston Celtics",
+    "Minnesota vs Los Angeles C (2026-12-02) ≠ Houston Rockets vs Los Angeles Lakers"
   ],
-  "matched": 78,
-  "fixtures": 80,
+  "matched": 18,
+  "fixtures": 26,
   "opportunities": 0,
   "kalshi_events": 167,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "17",
-    "7",
-    "8",
-    "23",
-    "35"
+    "34",
+    "132",
+    "138"
   ],
   "fixture_sample": {
-    "fixtureId": "id1000002371945434",
-    "participant1Id": 2689,
-    "participant2Id": 2686,
-    "sportId": 10,
-    "tournamentId": 23,
-    "seasonId": 140782,
+    "fixtureId": "id1100013273719800",
+    "participant1Id": 3424,
+    "participant2Id": 3417,
+    "sportId": 11,
+    "tournamentId": 132,
+    "seasonId": 142074,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-11-30T17:30:00.000Z",
+    "startTime": "2026-12-01T00:00:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-11-26T09:54:07.284Z",
+    "updatedAt": "2026-11-30T06:00:32.054Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "101026",
-      "101645",
-      "105261",
-      "101448",
-      "101272",
-      "101882",
-      "101346",
-      "101539",
-      "101878",
-      "101732"
+      "11236",
+      "114272",
+      "11244",
+      "111416",
+      "11256",
+      "111648",
+      "111084",
+      "11232",
+      "111486",
+      "114216"
     ]
   },
-  "oddspapi_used_this_month": 34,
-  "sans_cotes": 22,
+  "oddspapi_used_this_month": 35,
   "best_arb": {
-    "match": "Barcelona vs Celta Vigo",
-    "margin": -0.0158,
+    "match": "Monaco vs Angers",
+    "margin": -0.0205,
     "legs": [
-      "Kalshi NON « Celta Vigo » à 0.96 $",
-      "Kalshi OUI « Celta Vigo » à 0.05 $"
+      "Kalshi NON « Angers » à 0.92 $",
+      "Kalshi OUI « Angers » à 0.09 $"
     ]
-  }
+  },
+  "sans_cotes": 29
 }
