@@ -1,17 +1,9 @@
 {
  "oddspapi": {
   "month": "2026-11",
-  "used": 35
+  "used": 36
  },
  "alerts": {
-  "arb|KXUCLGAME-26DEC09ARSRMA|bet365:['away']|kalshi:['draw', 'home']": [
-   1795787912.4030318,
-   0.05478923029580907
-  ],
-  "value|KXUCLGAME-26DEC09ARSRMA|bet365|away": [
-   1795787912.4030817,
-   0.27684729064039404
-  ],
   "value|KXNBAGAME-26NOV27MEMMIN|bet365|p2": [
    1795806061.3779492,
    0.041649999999999965
@@ -29,5 +21,5 @@
    0.013566002171622635
   ]
  },
- "rotation": 2
+ "rotation": 1
 }
