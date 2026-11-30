@@ -1,10 +1,10 @@
 {
-  "time": "2026-11-30T19:01:12Z",
+  "time": "2026-11-30T23:01:01Z",
   "kalshi_series": {
     "KXEPLGAME": 30,
     "KXUCLGAME": 18,
-    "KXLALIGAGAME": 24,
-    "KXSERIEAGAME": 22,
+    "KXLALIGAGAME": 23,
+    "KXSERIEAGAME": 20,
     "KXBUNDESLIGAGAME": 18,
     "KXLIGUE1GAME": 17,
     "KXATPMATCH": 0,
@@ -14,66 +14,72 @@
   },
   "errors": [],
   "unmatched": [
-    "Nice vs Lens (2026-12-12) ≠ Le Havre AC vs Le Mans FC",
-    "Toronto vs Houston (2026-12-01) ≠ Houston Rockets vs Los Angeles Lakers",
-    "Los Angeles C vs Phoenix (2026-12-01) ≠ Houston Rockets vs Los Angeles Lakers",
-    "Denver vs Philadelphia (2026-12-02) ≠ Detroit Pistons vs Denver Nuggets",
-    "Memphis vs Detroit (2026-12-02) ≠ Detroit Pistons vs Denver Nuggets",
-    "Charlotte vs Boston (2026-12-02) ≠ Charlotte Hornets vs Washington Wizards / Dallas Mavericks vs Boston Celtics",
-    "Los Angeles L vs New Orleans (2026-12-02) ≠ Houston Rockets vs Los Angeles Lakers / Sacramento Kings vs New Orleans Pelicans",
-    "New York vs Milwaukee (2026-12-02) ≠ Milwaukee Bucks vs San Antonio Spurs",
-    "Orlando vs Dallas (2026-12-02) ≠ Dallas Mavericks vs Boston Celtics",
-    "Toronto vs San Antonio (2026-12-02) ≠ Milwaukee Bucks vs San Antonio Spurs",
-    "Sacramento vs Phoenix (2026-12-02) ≠ Sacramento Kings vs New Orleans Pelicans",
-    "Minnesota vs Los Angeles C (2026-12-02) ≠ Houston Rockets vs Los Angeles Lakers"
+    "Manchester City vs Chelsea (2026-12-12) ≠ Crystal Palace vs Manchester United",
+    "Hull City vs Tottenham (2026-12-14) ≠ Sunderland AFC vs Nottingham Forest",
+    "Aston Villa vs PSG (2026-12-08) ≠ Sevilla FC vs Malaga CF / Villarreal CF vs Sabah Masazir",
+    "Vallecano vs Bilbao (2026-12-09) ≠ PSV Eindhoven vs Atletico Madrid",
+    "Elche vs Sevilla (2026-12-11) ≠ US Lecce vs Sassuolo Calcio",
+    "Villarreal vs Vallecano (2026-12-12) ≠ Atletico Madrid vs Valencia CF / Coventry City vs Aston Villa",
+    "Malaga vs Barcelona (2026-12-12) ≠ Arsenal FC vs AFC Bournemouth",
+    "Cagliari vs Venezia (2026-12-12) ≠ Atletico Madrid vs Valencia CF",
+    "Como vs Bologna (2026-12-12) ≠ 1. FC Cologne vs RB Leipzig",
+    "Augsburg vs FC Köln (2026-12-05) ≠ FC Augsburg vs 1. FC Cologne",
+    "Hamburg vs Schalke (2026-12-11) ≠ Borussia Dortmund vs FC Augsburg",
+    "FC Köln vs Leipzig (2026-12-12) ≠ 1. FC Cologne vs RB Leipzig",
+    "Hoffenheim vs Bayern Munich (2026-12-13) ≠ VfB Stuttgart vs Union Berlin"
   ],
-  "matched": 30,
-  "fixtures": 41,
+  "matched": 84,
+  "fixtures": 86,
   "opportunities": 0,
-  "kalshi_events": 167,
+  "kalshi_events": 164,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "34",
-    "132",
-    "138"
+    "17",
+    "7",
+    "8",
+    "23",
+    "35"
   ],
   "fixture_sample": {
-    "fixtureId": "id1100013273719798",
-    "participant1Id": 3430,
-    "participant2Id": 3431,
-    "sportId": 11,
-    "tournamentId": 132,
-    "seasonId": 142074,
+    "fixtureId": "id1000000872478922",
+    "participant1Id": 2824,
+    "participant2Id": 2829,
+    "sportId": 10,
+    "tournamentId": 8,
+    "seasonId": 142176,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-01T00:00:00.000Z",
+    "startTime": "2026-12-02T18:00:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-11-30T03:59:55.949Z",
+    "updatedAt": "2026-11-26T09:42:30.332Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "11224",
-      "115728",
-      "11636",
-      "111670",
-      "114284",
-      "11234",
-      "11230",
-      "111",
-      "111424",
-      "111436"
+      "102236",
+      "102226",
+      "105305",
+      "105377",
+      "106157",
+      "102161",
+      "101",
+      "10214",
+      "106149",
+      "105297"
     ]
   },
-  "oddspapi_used_this_month": 37,
+  "participants_refreshed": [
+    10
+  ],
+  "oddspapi_used_this_month": 39,
+  "sans_cotes": 12,
   "best_arb": {
-    "match": "Monaco vs Angers",
-    "margin": -0.0205,
+    "match": "Barcelona vs Celta Vigo",
+    "margin": -0.0158,
     "legs": [
-      "Kalshi NON « Angers » à 0.92 $",
-      "Kalshi OUI « Angers » à 0.09 $"
+      "Kalshi NON « Celta Vigo » à 0.96 $",
+      "Kalshi OUI « Celta Vigo » à 0.05 $"
     ]
-  },
-  "sans_cotes": 13
+  }
 }
