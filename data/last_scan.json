@@ -1,80 +1,66 @@
 {
-  "time": "2026-11-29T23:01:05Z",
+  "time": "2026-11-30T03:00:59Z",
   "kalshi_series": {
-    "KXEPLGAME": 29,
+    "KXEPLGAME": 30,
     "KXUCLGAME": 18,
-    "KXLALIGAGAME": 23,
-    "KXSERIEAGAME": 20,
+    "KXLALIGAGAME": 24,
+    "KXSERIEAGAME": 22,
     "KXBUNDESLIGAGAME": 18,
     "KXLIGUE1GAME": 17,
     "KXATPMATCH": 0,
     "KXWTAMATCH": 0,
-    "KXNBAGAME": 37,
-    "KXEUROLEAGUEGAME": 0
+    "KXNBAGAME": 31,
+    "KXEUROLEAGUEGAME": 7
   },
   "errors": [],
-  "unmatched": [
-    "Crystal Palace vs Manchester United (2026-12-13) ≠ Ipswich Town vs Newcastle United / Liverpool FC vs Leeds United",
-    "Aston Villa vs PSG (2026-12-08) ≠ Sevilla FC vs Malaga CF",
-    "Vallecano vs Bilbao (2026-12-09) ≠ PSV Eindhoven vs Atletico Madrid",
-    "Villarreal vs Vallecano (2026-12-12) ≠ Atletico Madrid vs Valencia CF / Coventry City vs Aston Villa",
-    "Malaga vs Barcelona (2026-12-12) ≠ Arsenal FC vs AFC Bournemouth",
-    "Cagliari vs Venezia (2026-12-12) ≠ Atletico Madrid vs Valencia CF",
-    "Como vs Bologna (2026-12-12) ≠ 1. FC Cologne vs RB Leipzig",
-    "Augsburg vs FC Köln (2026-12-05) ≠ FC Augsburg vs 1. FC Cologne",
-    "Hamburg vs Schalke (2026-12-11) ≠ Borussia Dortmund vs FC Augsburg",
-    "FC Köln vs Leipzig (2026-12-12) ≠ 1. FC Cologne vs RB Leipzig",
-    "Mainz vs Freiburg (2026-12-13) ≠ SSC Napoli vs AC Milan / Juventus Turin vs AC Monza"
-  ],
-  "matched": 75,
-  "fixtures": 78,
+  "unmatched": [],
+  "matched": 13,
+  "fixtures": 22,
   "opportunities": 0,
-  "kalshi_events": 162,
+  "kalshi_events": 167,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "17",
-    "7",
-    "8",
-    "23",
-    "35"
+    "34",
+    "132",
+    "138"
   ],
   "fixture_sample": {
-    "fixtureId": "id1000002371945434",
-    "participant1Id": 2689,
-    "participant2Id": 2686,
+    "fixtureId": "id1000003472036342",
+    "participant1Id": 1681,
+    "participant2Id": 1644,
     "sportId": 10,
-    "tournamentId": 23,
-    "seasonId": 140782,
+    "tournamentId": 34,
+    "seasonId": 140780,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-11-30T17:30:00.000Z",
+    "startTime": "2026-12-04T19:45:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-11-26T09:54:07.284Z",
+    "updatedAt": "2026-11-27T01:48:17.051Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "101201",
-      "105273",
-      "101412",
-      "106339",
-      "10807",
-      "10214",
-      "105285",
-      "105261",
-      "10839",
-      "10256"
+      "102462",
+      "10799",
+      "101551",
+      "101866",
+      "101874",
+      "101480",
+      "101476",
+      "10815",
+      "101535",
+      "101649"
     ]
   },
-  "oddspapi_used_this_month": 32,
-  "sans_cotes": 22,
+  "oddspapi_used_this_month": 33,
   "best_arb": {
-    "match": "Brentford vs Manchester City",
-    "margin": -0.0026,
+    "match": "Monaco vs Angers",
+    "margin": -0.0266,
     "legs": [
-      "Kalshi NON « Manchester City » à 0.51 $",
-      "bet365 « Manchester City » @ 2.15"
+      "Kalshi NON « Tie » à 0.86 $",
+      "Kalshi OUI « Tie » à 0.15 $"
     ]
-  }
+  },
+  "sans_cotes": 42
 }
