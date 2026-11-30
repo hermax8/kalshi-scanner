@@ -1,5 +1,5 @@
 {
-  "time": "2026-11-30T15:01:04Z",
+  "time": "2026-11-30T19:01:12Z",
   "kalshi_series": {
     "KXEPLGAME": 30,
     "KXUCLGAME": 18,
@@ -14,67 +14,66 @@
   },
   "errors": [],
   "unmatched": [
-    "Crystal Palace vs Manchester United (2026-12-13) ≠ Ipswich Town vs Newcastle United / Liverpool FC vs Leeds United",
-    "Aston Villa vs PSG (2026-12-08) ≠ Sevilla FC vs Malaga CF",
-    "Vallecano vs Bilbao (2026-12-09) ≠ PSV Eindhoven vs Atletico Madrid",
-    "Elche vs Sevilla (2026-12-11) ≠ US Lecce vs Sassuolo Calcio",
-    "Villarreal vs Vallecano (2026-12-12) ≠ Atletico Madrid vs Valencia CF / Coventry City vs Aston Villa",
-    "Malaga vs Barcelona (2026-12-12) ≠ Arsenal FC vs AFC Bournemouth",
-    "Cagliari vs Venezia (2026-12-12) ≠ Atletico Madrid vs Valencia CF",
-    "Como vs Bologna (2026-12-12) ≠ 1. FC Cologne vs RB Leipzig",
-    "Augsburg vs FC Köln (2026-12-05) ≠ FC Augsburg vs 1. FC Cologne",
-    "FC Köln vs Leipzig (2026-12-12) ≠ 1. FC Cologne vs RB Leipzig",
-    "Mainz vs Freiburg (2026-12-13) ≠ SSC Napoli vs AC Milan / Juventus Turin vs AC Monza"
+    "Nice vs Lens (2026-12-12) ≠ Le Havre AC vs Le Mans FC",
+    "Toronto vs Houston (2026-12-01) ≠ Houston Rockets vs Los Angeles Lakers",
+    "Los Angeles C vs Phoenix (2026-12-01) ≠ Houston Rockets vs Los Angeles Lakers",
+    "Denver vs Philadelphia (2026-12-02) ≠ Detroit Pistons vs Denver Nuggets",
+    "Memphis vs Detroit (2026-12-02) ≠ Detroit Pistons vs Denver Nuggets",
+    "Charlotte vs Boston (2026-12-02) ≠ Charlotte Hornets vs Washington Wizards / Dallas Mavericks vs Boston Celtics",
+    "Los Angeles L vs New Orleans (2026-12-02) ≠ Houston Rockets vs Los Angeles Lakers / Sacramento Kings vs New Orleans Pelicans",
+    "New York vs Milwaukee (2026-12-02) ≠ Milwaukee Bucks vs San Antonio Spurs",
+    "Orlando vs Dallas (2026-12-02) ≠ Dallas Mavericks vs Boston Celtics",
+    "Toronto vs San Antonio (2026-12-02) ≠ Milwaukee Bucks vs San Antonio Spurs",
+    "Sacramento vs Phoenix (2026-12-02) ≠ Sacramento Kings vs New Orleans Pelicans",
+    "Minnesota vs Los Angeles C (2026-12-02) ≠ Houston Rockets vs Los Angeles Lakers"
   ],
-  "matched": 79,
-  "fixtures": 81,
+  "matched": 30,
+  "fixtures": 41,
   "opportunities": 0,
   "kalshi_events": 167,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "17",
-    "7",
-    "8",
-    "23",
-    "35"
+    "34",
+    "132",
+    "138"
   ],
   "fixture_sample": {
-    "fixtureId": "id1000002371945434",
-    "participant1Id": 2689,
-    "participant2Id": 2686,
-    "sportId": 10,
-    "tournamentId": 23,
-    "seasonId": 140782,
+    "fixtureId": "id1100013273719798",
+    "participant1Id": 3430,
+    "participant2Id": 3431,
+    "sportId": 11,
+    "tournamentId": 132,
+    "seasonId": 142074,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-11-30T17:30:00.000Z",
+    "startTime": "2026-12-01T00:00:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-11-26T09:54:07.284Z",
+    "updatedAt": "2026-11-30T03:59:55.949Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "105313",
-      "106327",
-      "102254",
-      "10795",
-      "101127",
-      "10244",
-      "101535",
-      "101760",
-      "101201",
-      "105357"
+      "11224",
+      "115728",
+      "11636",
+      "111670",
+      "114284",
+      "11234",
+      "11230",
+      "111",
+      "111424",
+      "111436"
     ]
   },
-  "oddspapi_used_this_month": 36,
-  "sans_cotes": 22,
+  "oddspapi_used_this_month": 37,
   "best_arb": {
-    "match": "Tottenham vs Fulham",
-    "margin": -0.0066,
+    "match": "Monaco vs Angers",
+    "margin": -0.0205,
     "legs": [
-      "bet365 « Tottenham » @ 1.82",
-      "Kalshi NON « Tottenham » à 0.43 $"
+      "Kalshi NON « Angers » à 0.92 $",
+      "Kalshi OUI « Angers » à 0.09 $"
     ]
-  }
+  },
+  "sans_cotes": 13
 }
