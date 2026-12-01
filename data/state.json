@@ -1,13 +1,13 @@
 {
  "oddspapi": {
   "month": "2026-12",
-  "used": 5
+  "used": 6
  },
  "alerts": {
-  "arb|KXNBAGAME-26NOV28INDCHI|bet365:['p2']|kalshi:['p1']": [
-   1795892461.0750139,
-   0.013566002171622635
+  "arb|KXNBAGAME-26DEC01ATLMIA|bet365:['p1']|kalshi:['p2']": [
+   1796151677.3067539,
+   0.018430386689825225
   ]
  },
- "rotation": 1
+ "rotation": 2
 }
