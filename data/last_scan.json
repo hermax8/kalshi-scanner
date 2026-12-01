@@ -1,7 +1,7 @@
 {
-  "time": "2026-12-01T19:01:14Z",
+  "time": "2026-12-01T23:01:06Z",
   "kalshi_series": {
-    "KXEPLGAME": 30,
+    "KXEPLGAME": 29,
     "KXUCLGAME": 18,
     "KXLALIGAGAME": 23,
     "KXSERIEAGAME": 20,
@@ -14,65 +14,62 @@
   },
   "errors": [],
   "unmatched": [
-    "Los Angeles C vs Phoenix (2026-12-01) ≠ Phoenix Suns vs LA Clippers",
-    "Denver vs Philadelphia (2026-12-02) ≠ Philadelphia 76ers vs Memphis Grizzlies",
-    "Memphis vs Detroit (2026-12-02) ≠ Philadelphia 76ers vs Memphis Grizzlies",
-    "Indiana vs Atlanta (2026-12-02) ≠ Cleveland Cavaliers vs Indiana Pacers / Miami Heat vs Atlanta Hawks",
-    "New York vs Milwaukee (2026-12-02) ≠ Chicago Bulls vs New York Knicks",
-    "Toronto vs San Antonio (2026-12-02) ≠ Houston Rockets vs Toronto Raptors",
-    "Sacramento vs Phoenix (2026-12-02) ≠ Phoenix Suns vs LA Clippers",
-    "Minnesota vs Los Angeles C (2026-12-02) ≠ Portland Trail Blazers vs Minnesota Timberwolves",
-    "Washington vs Miami (2026-12-03) ≠ Miami Heat vs Atlanta Hawks",
-    "Cleveland vs Chicago (2026-12-03) ≠ Cleveland Cavaliers vs Indiana Pacers / Chicago Bulls vs New York Knicks",
-    "Utah vs Portland (2026-12-03) ≠ Golden State Warriors vs Utah Jazz / Portland Trail Blazers vs Minnesota Timberwolves"
+    "Vallecano vs Bilbao (2026-12-09) ≠ PSV Eindhoven vs Atletico Madrid",
+    "Elche vs Sevilla (2026-12-11) ≠ US Lecce vs Sassuolo Calcio",
+    "Villarreal vs Vallecano (2026-12-12) ≠ Atletico Madrid vs Valencia CF / Coventry City vs Aston Villa",
+    "Malaga vs Barcelona (2026-12-12) ≠ Como 1907 vs Bologna FC / Arsenal FC vs AFC Bournemouth",
+    "Augsburg vs FC Köln (2026-12-05) ≠ FC Augsburg vs 1. FC Cologne",
+    "FC Köln vs Leipzig (2026-12-12) ≠ 1. FC Cologne vs RB Leipzig"
   ],
-  "matched": 38,
-  "fixtures": 45,
-  "opportunities": 1,
-  "kalshi_events": 173,
+  "matched": 99,
+  "fixtures": 101,
+  "opportunities": 0,
+  "kalshi_events": 172,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "34",
-    "132",
-    "138"
+    "17",
+    "7",
+    "8",
+    "23",
+    "35"
   ],
   "fixture_sample": {
-    "fixtureId": "id1100013273719812",
-    "participant1Id": 3432,
-    "participant2Id": 3419,
-    "sportId": 11,
-    "tournamentId": 132,
-    "seasonId": 142074,
+    "fixtureId": "id1000000872478922",
+    "participant1Id": 2824,
+    "participant2Id": 2829,
+    "sportId": 10,
+    "tournamentId": 8,
+    "seasonId": 142176,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-02T00:00:00.000Z",
+    "startTime": "2026-12-02T18:00:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-12-01T01:56:20.798Z",
+    "updatedAt": "2026-11-26T09:42:30.332Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "111674",
-      "111096",
-      "111106",
-      "111122",
-      "111436",
-      "11642",
-      "11344",
-      "111458",
-      "11280",
-      "111492"
+      "101724",
+      "101555",
+      "106371",
+      "101074",
+      "101563",
+      "101432",
+      "101645",
+      "105285",
+      "10783",
+      "105277"
     ]
   },
-  "oddspapi_used_this_month": 6,
+  "oddspapi_used_this_month": 7,
   "best_arb": {
-    "match": "Atlanta vs Miami",
-    "margin": 0.0184,
+    "match": "Real Madrid vs Osasuna",
+    "margin": -0.017,
     "legs": [
-      "bet365 « Miami » @ 1.80",
-      "Kalshi OUI « Atlanta » à 0.40 $"
+      "Kalshi NON « Osasuna » à 0.95 $",
+      "Kalshi OUI « Osasuna » à 0.06 $"
     ]
   },
-  "sans_cotes": 15
+  "sans_cotes": 3
 }
