@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-01T07:01:02Z",
+  "time": "2026-12-01T11:01:04Z",
   "kalshi_series": {
     "KXEPLGAME": 30,
     "KXUCLGAME": 18,
@@ -14,70 +14,66 @@
   },
   "errors": [],
   "unmatched": [
-    "Newcastle vs Manchester United (2026-12-02) ≠ Manchester City vs Leeds United",
-    "Manchester City vs Chelsea (2026-12-12) ≠ Crystal Palace vs Manchester United",
-    "Hull City vs Tottenham (2026-12-14) ≠ Sunderland AFC vs Nottingham Forest",
-    "Aston Villa vs PSG (2026-12-08) ≠ Sevilla FC vs Malaga CF / Villarreal CF vs Sabah Masazir",
-    "Vallecano vs Bilbao (2026-12-09) ≠ PSV Eindhoven vs Atletico Madrid",
-    "Elche vs Sevilla (2026-12-11) ≠ US Lecce vs Sassuolo Calcio",
-    "Villarreal vs Vallecano (2026-12-12) ≠ Atletico Madrid vs Valencia CF / Coventry City vs Aston Villa",
-    "Malaga vs Barcelona (2026-12-12) ≠ Arsenal FC vs AFC Bournemouth",
-    "Cagliari vs Venezia (2026-12-12) ≠ Atletico Madrid vs Valencia CF",
-    "Como vs Bologna (2026-12-12) ≠ 1. FC Cologne vs RB Leipzig",
-    "Augsburg vs FC Köln (2026-12-05) ≠ FC Augsburg vs 1. FC Cologne",
-    "Hamburg vs Schalke (2026-12-11) ≠ Borussia Dortmund vs FC Augsburg",
-    "FC Köln vs Leipzig (2026-12-12) ≠ 1. FC Cologne vs RB Leipzig",
-    "Hoffenheim vs Bayern Munich (2026-12-13) ≠ VfB Stuttgart vs Union Berlin"
+    "Nice vs Lens (2026-12-12) ≠ Le Havre AC vs Le Mans FC",
+    "Los Angeles C vs Phoenix (2026-12-01) ≠ Phoenix Suns vs LA Clippers",
+    "Denver vs Philadelphia (2026-12-02) ≠ Philadelphia 76ers vs Memphis Grizzlies",
+    "Memphis vs Detroit (2026-12-02) ≠ Philadelphia 76ers vs Memphis Grizzlies",
+    "Indiana vs Atlanta (2026-12-02) ≠ Cleveland Cavaliers vs Indiana Pacers / Miami Heat vs Atlanta Hawks",
+    "New York vs Milwaukee (2026-12-02) ≠ Chicago Bulls vs New York Knicks",
+    "Toronto vs San Antonio (2026-12-02) ≠ Houston Rockets vs Toronto Raptors",
+    "Sacramento vs Phoenix (2026-12-02) ≠ Phoenix Suns vs LA Clippers",
+    "Minnesota vs Los Angeles C (2026-12-02) ≠ Portland Trail Blazers vs Minnesota Timberwolves",
+    "Washington vs Miami (2026-12-03) ≠ Miami Heat vs Atlanta Hawks",
+    "Cleveland vs Chicago (2026-12-03) ≠ Cleveland Cavaliers vs Indiana Pacers / Chicago Bulls vs New York Knicks",
+    "Utah vs Portland (2026-12-03) ≠ Golden State Warriors vs Utah Jazz / Portland Trail Blazers vs Minnesota Timberwolves"
   ],
-  "matched": 87,
-  "fixtures": 89,
+  "matched": 37,
+  "fixtures": 43,
   "opportunities": 0,
   "kalshi_events": 173,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "17",
-    "7",
-    "8",
-    "23",
-    "35"
+    "34",
+    "132",
+    "138"
   ],
   "fixture_sample": {
-    "fixtureId": "id1000001772221444",
-    "participant1Id": 11,
-    "participant2Id": 32,
-    "sportId": 10,
-    "tournamentId": 17,
-    "seasonId": 140756,
+    "fixtureId": "id1100013273719812",
+    "participant1Id": 3432,
+    "participant2Id": 3419,
+    "sportId": 11,
+    "tournamentId": 132,
+    "seasonId": 142074,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-01T20:00:00.000Z",
+    "startTime": "2026-12-02T00:00:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-11-28T23:45:28.894Z",
+    "updatedAt": "2026-12-01T01:56:20.798Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "101697",
-      "106157",
-      "105297",
-      "105265",
-      "101902",
-      "106165",
-      "105345",
-      "101030",
-      "101842",
-      "105313"
+      "118394",
+      "111674",
+      "111646",
+      "111",
+      "11268",
+      "114312",
+      "111496",
+      "11298",
+      "114680",
+      "111662"
     ]
   },
-  "oddspapi_used_this_month": 3,
+  "oddspapi_used_this_month": 4,
   "best_arb": {
-    "match": "Barcelona vs Celta Vigo",
-    "margin": -0.0158,
+    "match": "Monaco vs Angers",
+    "margin": -0.0205,
     "legs": [
-      "Kalshi NON « Celta Vigo » à 0.96 $",
-      "Kalshi OUI « Celta Vigo » à 0.05 $"
+      "Kalshi NON « Angers » à 0.92 $",
+      "Kalshi OUI « Angers » à 0.09 $"
     ]
   },
-  "sans_cotes": 8
+  "sans_cotes": 15
 }
