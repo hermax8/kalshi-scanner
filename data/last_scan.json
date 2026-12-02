@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-01T23:01:06Z",
+  "time": "2026-12-02T03:01:01Z",
   "kalshi_series": {
     "KXEPLGAME": 29,
     "KXUCLGAME": 18,
@@ -9,67 +9,61 @@
     "KXLIGUE1GAME": 17,
     "KXATPMATCH": 0,
     "KXWTAMATCH": 0,
-    "KXNBAGAME": 37,
+    "KXNBAGAME": 35,
     "KXEUROLEAGUEGAME": 10
   },
   "errors": [],
   "unmatched": [
-    "Vallecano vs Bilbao (2026-12-09) ≠ PSV Eindhoven vs Atletico Madrid",
-    "Elche vs Sevilla (2026-12-11) ≠ US Lecce vs Sassuolo Calcio",
-    "Villarreal vs Vallecano (2026-12-12) ≠ Atletico Madrid vs Valencia CF / Coventry City vs Aston Villa",
-    "Malaga vs Barcelona (2026-12-12) ≠ Como 1907 vs Bologna FC / Arsenal FC vs AFC Bournemouth",
-    "Augsburg vs FC Köln (2026-12-05) ≠ FC Augsburg vs 1. FC Cologne",
-    "FC Köln vs Leipzig (2026-12-12) ≠ 1. FC Cologne vs RB Leipzig"
+    "Minnesota vs Los Angeles C (2026-12-02) ≠ Portland Trail Blazers vs Minnesota Timberwolves",
+    "Utah vs Portland (2026-12-03) ≠ Portland Trail Blazers vs Minnesota Timberwolves"
   ],
-  "matched": 99,
-  "fixtures": 101,
+  "matched": 32,
+  "fixtures": 38,
   "opportunities": 0,
-  "kalshi_events": 172,
+  "kalshi_events": 170,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "17",
-    "7",
-    "8",
-    "23",
-    "35"
+    "34",
+    "132",
+    "138"
   ],
   "fixture_sample": {
-    "fixtureId": "id1000000872478922",
-    "participant1Id": 2824,
-    "participant2Id": 2829,
-    "sportId": 10,
-    "tournamentId": 8,
-    "seasonId": 142176,
+    "fixtureId": "id1100013273719824",
+    "participant1Id": 3414,
+    "participant2Id": 3426,
+    "sportId": 11,
+    "tournamentId": 132,
+    "seasonId": 142074,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-02T18:00:00.000Z",
+    "startTime": "2026-12-02T04:00:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-11-26T09:42:30.332Z",
+    "updatedAt": "2026-12-01T04:03:43.747Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "101724",
-      "101555",
-      "106371",
-      "101074",
-      "101563",
-      "101432",
-      "101645",
-      "105285",
-      "10783",
-      "105277"
+      "111590",
+      "114612",
+      "111598",
+      "115752",
+      "11630",
+      "11612",
+      "115728",
+      "114660",
+      "11224",
+      "111628"
     ]
   },
-  "oddspapi_used_this_month": 7,
+  "oddspapi_used_this_month": 8,
   "best_arb": {
-    "match": "Real Madrid vs Osasuna",
-    "margin": -0.017,
+    "match": "Minnesota vs Portland",
+    "margin": -0.0219,
     "legs": [
-      "Kalshi NON « Osasuna » à 0.95 $",
-      "Kalshi OUI « Osasuna » à 0.06 $"
+      "bet365 « Portland » @ 1.68",
+      "Kalshi OUI « Minnesota » à 0.40 $"
     ]
   },
-  "sans_cotes": 3
+  "sans_cotes": 28
 }
