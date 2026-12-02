@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-02T11:01:07Z",
+  "time": "2026-12-02T15:01:18Z",
   "kalshi_series": {
     "KXEPLGAME": 29,
     "KXUCLGAME": 18,
@@ -14,55 +14,62 @@
   },
   "errors": [],
   "unmatched": [
-    "Minnesota vs Los Angeles C (2026-12-02) ≠ New Orleans Pelicans vs Los Angeles Lakers / LA Clippers vs Minnesota Timberwolves"
+    "Vallecano vs Bilbao (2026-12-09) ≠ PSV Eindhoven vs Atletico Madrid",
+    "Elche vs Sevilla (2026-12-11) ≠ US Lecce vs Sassuolo Calcio",
+    "Villarreal vs Vallecano (2026-12-12) ≠ Atletico Madrid vs Valencia CF / Coventry City vs Aston Villa",
+    "Malaga vs Barcelona (2026-12-12) ≠ Como 1907 vs Bologna FC / Arsenal FC vs AFC Bournemouth",
+    "Augsburg vs FC Köln (2026-12-05) ≠ FC Augsburg vs 1. FC Cologne",
+    "FC Köln vs Leipzig (2026-12-12) ≠ 1. FC Cologne vs RB Leipzig"
   ],
-  "matched": 41,
-  "fixtures": 48,
+  "matched": 99,
+  "fixtures": 101,
   "opportunities": 0,
   "kalshi_events": 164,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "34",
-    "132",
-    "138"
+    "17",
+    "7",
+    "8",
+    "23",
+    "35"
   ],
   "fixture_sample": {
-    "fixtureId": "id1100013273719828",
-    "participant1Id": 3424,
-    "participant2Id": 3415,
-    "sportId": 11,
-    "tournamentId": 132,
-    "seasonId": 142074,
+    "fixtureId": "id1000000872478922",
+    "participant1Id": 2824,
+    "participant2Id": 2829,
+    "sportId": 10,
+    "tournamentId": 8,
+    "seasonId": 142176,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-03T00:00:00.000Z",
+    "startTime": "2026-12-02T18:00:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-12-02T04:54:07.064Z",
+    "updatedAt": "2026-11-26T09:42:30.332Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "114292",
-      "114284",
-      "111442",
-      "114684",
-      "114644",
-      "114244",
-      "111584",
-      "111668",
-      "111120",
-      "111600"
+      "101038",
+      "1020",
+      "101842",
+      "105293",
+      "101508",
+      "101760",
+      "10807",
+      "101846",
+      "10242",
+      "10911"
     ]
   },
-  "oddspapi_used_this_month": 10,
+  "oddspapi_used_this_month": 11,
   "best_arb": {
-    "match": "Memphis vs Detroit",
-    "margin": -0.0179,
+    "match": "Barcelona vs Celta Vigo",
+    "margin": -0.0158,
     "legs": [
-      "Kalshi NON « Memphis » à 0.69 $",
-      "bet365 « Memphis » @ 3.30"
+      "Kalshi NON « Celta Vigo » à 0.96 $",
+      "Kalshi OUI « Celta Vigo » à 0.05 $"
     ]
   },
-  "sans_cotes": 14
+  "sans_cotes": 3
 }
