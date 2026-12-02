@@ -1,9 +1,9 @@
 {
-  "time": "2026-12-02T19:01:08Z",
+  "time": "2026-12-02T23:01:11Z",
   "kalshi_series": {
-    "KXEPLGAME": 29,
+    "KXEPLGAME": 21,
     "KXUCLGAME": 18,
-    "KXLALIGAGAME": 23,
+    "KXLALIGAGAME": 21,
     "KXSERIEAGAME": 20,
     "KXBUNDESLIGAGAME": 18,
     "KXLIGUE1GAME": 17,
@@ -14,55 +14,62 @@
   },
   "errors": [],
   "unmatched": [
-    "Minnesota vs Los Angeles C (2026-12-02) ≠ New Orleans Pelicans vs Los Angeles Lakers / LA Clippers vs Minnesota Timberwolves"
+    "Vallecano vs Bilbao (2026-12-09) ≠ PSV Eindhoven vs Atletico Madrid",
+    "Elche vs Sevilla (2026-12-11) ≠ US Lecce vs Sassuolo Calcio",
+    "Villarreal vs Vallecano (2026-12-12) ≠ Atletico Madrid vs Valencia CF / Coventry City vs Aston Villa",
+    "Malaga vs Barcelona (2026-12-12) ≠ Como 1907 vs Bologna FC / Arsenal FC vs AFC Bournemouth",
+    "Augsburg vs FC Köln (2026-12-05) ≠ FC Augsburg vs 1. FC Cologne",
+    "FC Köln vs Leipzig (2026-12-12) ≠ 1. FC Cologne vs RB Leipzig"
   ],
-  "matched": 41,
-  "fixtures": 48,
-  "opportunities": 1,
-  "kalshi_events": 164,
+  "matched": 89,
+  "fixtures": 91,
+  "opportunities": 0,
+  "kalshi_events": 154,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "34",
-    "132",
-    "138"
+    "17",
+    "7",
+    "8",
+    "23",
+    "35"
   ],
   "fixture_sample": {
-    "fixtureId": "id1100013273719828",
-    "participant1Id": 3424,
-    "participant2Id": 3415,
-    "sportId": 11,
-    "tournamentId": 132,
-    "seasonId": 142074,
+    "fixtureId": "id1000001772221454",
+    "participant1Id": 33,
+    "participant2Id": 43,
+    "sportId": 10,
+    "tournamentId": 17,
+    "seasonId": 140756,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-03T00:00:00.000Z",
+    "startTime": "2026-12-03T20:00:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-12-02T04:54:07.064Z",
+    "updatedAt": "2026-11-30T23:26:33.079Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "115756",
-      "114284",
-      "111100",
-      "111604",
-      "111600",
-      "11630",
-      "11642",
-      "111588",
-      "111496",
-      "11236"
+      "101448",
+      "10783",
+      "10779",
+      "102250",
+      "101551",
+      "101030",
+      "1010",
+      "101559",
+      "105333",
+      "101764"
     ]
   },
-  "oddspapi_used_this_month": 12,
+  "oddspapi_used_this_month": 13,
   "best_arb": {
-    "match": "Memphis vs Detroit",
-    "margin": 0.0486,
+    "match": "Manchester United vs Coventry",
+    "margin": -0.0132,
     "legs": [
-      "Kalshi NON « Memphis » à 0.60 $",
-      "bet365 « Memphis » @ 3.05"
+      "Kalshi NON « Coventry » à 0.84 $",
+      "bet365 « Coventry » @ 6.50"
     ]
   },
-  "sans_cotes": 14
+  "sans_cotes": 3
 }
