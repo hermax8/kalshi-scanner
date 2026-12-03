@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-02T23:01:11Z",
+  "time": "2026-12-03T03:01:05Z",
   "kalshi_series": {
     "KXEPLGAME": 21,
     "KXUCLGAME": 18,
@@ -9,67 +9,60 @@
     "KXLIGUE1GAME": 17,
     "KXATPMATCH": 0,
     "KXWTAMATCH": 0,
-    "KXNBAGAME": 29,
+    "KXNBAGAME": 26,
     "KXEUROLEAGUEGAME": 10
   },
   "errors": [],
   "unmatched": [
-    "Vallecano vs Bilbao (2026-12-09) ≠ PSV Eindhoven vs Atletico Madrid",
-    "Elche vs Sevilla (2026-12-11) ≠ US Lecce vs Sassuolo Calcio",
-    "Villarreal vs Vallecano (2026-12-12) ≠ Atletico Madrid vs Valencia CF / Coventry City vs Aston Villa",
-    "Malaga vs Barcelona (2026-12-12) ≠ Como 1907 vs Bologna FC / Arsenal FC vs AFC Bournemouth",
-    "Augsburg vs FC Köln (2026-12-05) ≠ FC Augsburg vs 1. FC Cologne",
-    "FC Köln vs Leipzig (2026-12-12) ≠ 1. FC Cologne vs RB Leipzig"
+    "Minnesota vs Los Angeles C (2026-12-02) ≠ LA Clippers vs Minnesota Timberwolves"
   ],
-  "matched": 89,
-  "fixtures": 91,
+  "matched": 31,
+  "fixtures": 38,
   "opportunities": 0,
-  "kalshi_events": 154,
+  "kalshi_events": 151,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "17",
-    "7",
-    "8",
-    "23",
-    "35"
+    "34",
+    "132",
+    "138"
   ],
   "fixture_sample": {
-    "fixtureId": "id1000001772221454",
-    "participant1Id": 33,
-    "participant2Id": 43,
-    "sportId": 10,
-    "tournamentId": 17,
-    "seasonId": 140756,
+    "fixtureId": "id1100013273719844",
+    "participant1Id": 3425,
+    "participant2Id": 3426,
+    "sportId": 11,
+    "tournamentId": 132,
+    "seasonId": 142074,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-03T20:00:00.000Z",
+    "startTime": "2026-12-03T03:30:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-11-30T23:26:33.079Z",
+    "updatedAt": "2026-12-02T04:54:08.084Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "101448",
-      "10783",
-      "10779",
-      "102250",
-      "101551",
-      "101030",
-      "1010",
-      "101559",
-      "105333",
-      "101764"
+      "111428",
+      "111098",
+      "116036",
+      "111642",
+      "114240",
+      "11630",
+      "11254",
+      "111106",
+      "114272",
+      "111464"
     ]
   },
-  "oddspapi_used_this_month": 13,
+  "oddspapi_used_this_month": 14,
   "best_arb": {
-    "match": "Manchester United vs Coventry",
-    "margin": -0.0132,
+    "match": "Valencia Basket vs Anadolu Efes SK",
+    "margin": -0.0218,
     "legs": [
-      "Kalshi NON « Coventry » à 0.84 $",
-      "bet365 « Coventry » @ 6.50"
+      "bet365 « Anadolu Efes SK » @ 2.20",
+      "Kalshi OUI « Valencia Basket » à 0.54 $"
     ]
   },
-  "sans_cotes": 3
+  "sans_cotes": 21
 }
