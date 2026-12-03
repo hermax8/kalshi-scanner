@@ -1,7 +1,7 @@
 {
  "oddspapi": {
   "month": "2026-12",
-  "used": 16
+  "used": 17
  },
  "alerts": {
   "arb|KXNBAGAME-26DEC01ATLMIA|bet365:['p1']|kalshi:['p2']": [
@@ -13,5 +13,5 @@
    0.04857200372062032
   ]
  },
- "rotation": 2
+ "rotation": 1
 }
