@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-03T15:01:06Z",
+  "time": "2026-12-03T19:01:06Z",
   "kalshi_series": {
     "KXEPLGAME": 21,
     "KXUCLGAME": 18,
@@ -14,62 +14,57 @@
   },
   "errors": [],
   "unmatched": [
-    "Vallecano vs Bilbao (2026-12-09) ≠ PSV Eindhoven vs Atletico Madrid",
-    "Elche vs Sevilla (2026-12-11) ≠ US Lecce vs Sassuolo Calcio",
-    "Villarreal vs Vallecano (2026-12-12) ≠ Atletico Madrid vs Valencia CF / Coventry City vs Aston Villa",
-    "Malaga vs Barcelona (2026-12-12) ≠ Como 1907 vs Bologna FC / Arsenal FC vs AFC Bournemouth",
-    "Augsburg vs FC Köln (2026-12-05) ≠ FC Augsburg vs 1. FC Cologne",
-    "FC Köln vs Leipzig (2026-12-12) ≠ 1. FC Cologne vs RB Leipzig"
+    "KK Crvena zvezda Belgrade vs Fenerbahce Istanbul (2026-12-03) ≠ Virtus Bologna vs KK Partizan Belgrade",
+    "Olimpia Milano vs Hapoel Tel-Aviv (2026-12-03) ≠ Baskonia Vitoria-Gasteiz vs Maccabi Tel-Aviv",
+    "Paris Basketball vs Bayern Munich (2026-12-03) ≠ BC Zalgiris Kaunas vs Dubai Basketball"
   ],
-  "matched": 89,
-  "fixtures": 91,
+  "matched": 30,
+  "fixtures": 36,
   "opportunities": 0,
   "kalshi_events": 143,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "17",
-    "7",
-    "8",
-    "23",
-    "35"
+    "34",
+    "132",
+    "138"
   ],
   "fixture_sample": {
-    "fixtureId": "id1000001772221454",
-    "participant1Id": 33,
-    "participant2Id": 43,
-    "sportId": 10,
-    "tournamentId": 17,
-    "seasonId": 140756,
+    "fixtureId": "id1100013873263226",
+    "participant1Id": 3540,
+    "participant2Id": 3543,
+    "sportId": 11,
+    "tournamentId": 138,
+    "seasonId": 143460,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-03T20:00:00.000Z",
+    "startTime": "2026-12-03T19:45:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-11-30T23:26:33.079Z",
+    "updatedAt": "2026-11-28T23:48:14.989Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "105237",
-      "10764",
-      "101736",
-      "101563",
-      "101038",
-      "101364",
-      "10811",
-      "104",
-      "101744",
-      "101902"
+      "111600",
+      "11358",
+      "114616",
+      "11162",
+      "115744",
+      "111068",
+      "111072",
+      "111042",
+      "113052",
+      "11378"
     ]
   },
-  "oddspapi_used_this_month": 17,
+  "oddspapi_used_this_month": 18,
   "best_arb": {
-    "match": "Real Madrid vs Osasuna",
-    "margin": -0.017,
+    "match": "Monaco vs Angers",
+    "margin": -0.0193,
     "legs": [
-      "Kalshi NON « Osasuna » à 0.95 $",
-      "Kalshi OUI « Osasuna » à 0.06 $"
+      "Kalshi NON « Angers » à 0.93 $",
+      "Kalshi OUI « Angers » à 0.08 $"
     ]
   },
-  "sans_cotes": 3
+  "sans_cotes": 12
 }
