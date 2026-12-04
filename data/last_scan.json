@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-04T11:01:05Z",
+  "time": "2026-12-04T15:01:11Z",
   "kalshi_series": {
     "KXEPLGAME": 20,
     "KXUCLGAME": 18,
@@ -13,54 +13,60 @@
     "KXEUROLEAGUEGAME": 3
   },
   "errors": [],
-  "unmatched": [],
-  "matched": 24,
-  "fixtures": 30,
+  "unmatched": [
+    "Vallecano vs Bilbao (2026-12-09) ≠ PSV Eindhoven vs Atletico Madrid",
+    "Augsburg vs FC Köln (2026-12-05) ≠ FC Augsburg vs 1. FC Cologne",
+    "FC Köln vs Leipzig (2026-12-12) ≠ 1. FC Cologne vs RB Leipzig"
+  ],
+  "matched": 94,
+  "fixtures": 96,
   "opportunities": 0,
   "kalshi_events": 135,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "34",
-    "132",
-    "138"
+    "17",
+    "7",
+    "8",
+    "23",
+    "35"
   ],
   "fixture_sample": {
-    "fixtureId": "id1100013873263228",
-    "participant1Id": 6678,
-    "participant2Id": 3508,
-    "sportId": 11,
-    "tournamentId": 138,
-    "seasonId": 143460,
+    "fixtureId": "id1000003572513346",
+    "participant1Id": 2672,
+    "participant2Id": 2561,
+    "sportId": 10,
+    "tournamentId": 35,
+    "seasonId": 140768,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-04T17:00:00.000Z",
+    "startTime": "2026-12-04T19:30:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-11-28T23:48:16.684Z",
+    "updatedAt": "2026-12-01T14:45:28.628Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "114636",
-      "11486",
-      "11522",
-      "115704",
-      "111620",
-      "111364",
-      "111046",
-      "11600",
-      "1198",
-      "111624"
+      "102131",
+      "10791",
+      "10226",
+      "105353",
+      "101559",
+      "10190",
+      "106205",
+      "10196",
+      "101744",
+      "105329"
     ]
   },
-  "oddspapi_used_this_month": 22,
+  "oddspapi_used_this_month": 23,
   "best_arb": {
-    "match": "ASVEL Lyon-Villeurbanne vs BC Olympiakos Piraeus",
-    "margin": -0.0205,
+    "match": "Bayern Munich vs Paderborn",
+    "margin": -0.017,
     "legs": [
-      "Kalshi OUI « BC Olympiakos Piraeus » à 0.92 $",
-      "Kalshi NON « BC Olympiakos Piraeus » à 0.09 $"
+      "Kalshi NON « Paderborn » à 0.95 $",
+      "Kalshi OUI « Paderborn » à 0.06 $"
     ]
   },
-  "sans_cotes": 11
+  "sans_cotes": 3
 }
