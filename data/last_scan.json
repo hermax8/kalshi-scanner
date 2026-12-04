@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-04T07:01:08Z",
+  "time": "2026-12-04T11:01:05Z",
   "kalshi_series": {
     "KXEPLGAME": 20,
     "KXUCLGAME": 18,
@@ -13,63 +13,54 @@
     "KXEUROLEAGUEGAME": 3
   },
   "errors": [],
-  "unmatched": [
-    "Vallecano vs Bilbao (2026-12-09) ≠ PSV Eindhoven vs Atletico Madrid",
-    "Elche vs Sevilla (2026-12-11) ≠ US Lecce vs Sassuolo Calcio",
-    "Villarreal vs Vallecano (2026-12-12) ≠ Atletico Madrid vs Valencia CF / Coventry City vs Aston Villa",
-    "Malaga vs Barcelona (2026-12-12) ≠ Como 1907 vs Bologna FC / Arsenal FC vs AFC Bournemouth",
-    "Augsburg vs FC Köln (2026-12-05) ≠ FC Augsburg vs 1. FC Cologne",
-    "FC Köln vs Leipzig (2026-12-12) ≠ 1. FC Cologne vs RB Leipzig"
-  ],
-  "matched": 88,
-  "fixtures": 90,
+  "unmatched": [],
+  "matched": 24,
+  "fixtures": 30,
   "opportunities": 0,
   "kalshi_events": 135,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "17",
-    "7",
-    "8",
-    "23",
-    "35"
+    "34",
+    "132",
+    "138"
   ],
   "fixture_sample": {
-    "fixtureId": "id1000003572513346",
-    "participant1Id": 2672,
-    "participant2Id": 2561,
-    "sportId": 10,
-    "tournamentId": 35,
-    "seasonId": 140768,
+    "fixtureId": "id1100013873263228",
+    "participant1Id": 6678,
+    "participant2Id": 3508,
+    "sportId": 11,
+    "tournamentId": 138,
+    "seasonId": 143460,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-04T19:30:00.000Z",
+    "startTime": "2026-12-04T17:00:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-12-01T14:45:28.628Z",
+    "updatedAt": "2026-11-28T23:48:16.684Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "108",
-      "106307",
-      "102208",
-      "101432",
-      "10290",
-      "10779",
-      "105313",
-      "102254",
-      "102206",
-      "106213"
+      "114636",
+      "11486",
+      "11522",
+      "115704",
+      "111620",
+      "111364",
+      "111046",
+      "11600",
+      "1198",
+      "111624"
     ]
   },
-  "oddspapi_used_this_month": 21,
+  "oddspapi_used_this_month": 22,
   "best_arb": {
-    "match": "Bayern Munich vs Paderborn",
-    "margin": -0.017,
+    "match": "ASVEL Lyon-Villeurbanne vs BC Olympiakos Piraeus",
+    "margin": -0.0205,
     "legs": [
-      "Kalshi NON « Paderborn » à 0.95 $",
-      "Kalshi OUI « Paderborn » à 0.06 $"
+      "Kalshi OUI « BC Olympiakos Piraeus » à 0.92 $",
+      "Kalshi NON « BC Olympiakos Piraeus » à 0.09 $"
     ]
   },
-  "sans_cotes": 6
+  "sans_cotes": 11
 }
