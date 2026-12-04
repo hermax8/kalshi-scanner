@@ -1,66 +1,72 @@
 {
-  "time": "2026-12-04T19:01:06Z",
+  "time": "2026-12-04T23:01:02Z",
   "kalshi_series": {
     "KXEPLGAME": 20,
     "KXUCLGAME": 18,
-    "KXLALIGAGAME": 21,
-    "KXSERIEAGAME": 22,
-    "KXBUNDESLIGAGAME": 19,
-    "KXLIGUE1GAME": 17,
+    "KXLALIGAGAME": 20,
+    "KXSERIEAGAME": 21,
+    "KXBUNDESLIGAGAME": 18,
+    "KXLIGUE1GAME": 16,
     "KXATPMATCH": 0,
     "KXWTAMATCH": 0,
     "KXNBAGAME": 15,
-    "KXEUROLEAGUEGAME": 3
+    "KXEUROLEAGUEGAME": 0
   },
   "errors": [],
-  "unmatched": [],
-  "matched": 22,
-  "fixtures": 28,
+  "unmatched": [
+    "Vallecano vs Bilbao (2026-12-09) ≠ PSV Eindhoven vs Atletico Madrid",
+    "Augsburg vs FC Köln (2026-12-05) ≠ FC Augsburg vs 1. FC Cologne",
+    "FC Köln vs Leipzig (2026-12-12) ≠ 1. FC Cologne vs RB Leipzig"
+  ],
+  "matched": 91,
+  "fixtures": 93,
   "opportunities": 0,
-  "kalshi_events": 135,
+  "kalshi_events": 128,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "34",
-    "132",
-    "138"
+    "17",
+    "7",
+    "8",
+    "23",
+    "35"
   ],
   "fixture_sample": {
-    "fixtureId": "id1100013873263232",
-    "participant1Id": 3501,
-    "participant2Id": 3536,
-    "sportId": 11,
-    "tournamentId": 138,
-    "seasonId": 143460,
+    "fixtureId": "id1000001772221462",
+    "participant1Id": 38,
+    "participant2Id": 44,
+    "sportId": 10,
+    "tournamentId": 17,
+    "seasonId": 140756,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-04T19:15:00.000Z",
+    "startTime": "2026-12-05T12:30:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-11-28T23:48:18.586Z",
+    "updatedAt": "2026-12-01T14:45:26.605Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "111068",
-      "118330",
-      "111554",
-      "111030",
-      "111038",
-      "11128",
-      "111452",
-      "11462",
-      "111536",
-      "11358"
+      "101376",
+      "10170",
+      "101504",
+      "101657",
+      "1022",
+      "10970",
+      "101641",
+      "102462",
+      "10835",
+      "101539"
     ]
   },
-  "oddspapi_used_this_month": 24,
+  "oddspapi_used_this_month": 25,
   "best_arb": {
-    "match": "ASVEL Lyon-Villeurbanne vs BC Olympiakos Piraeus",
+    "match": "Milan vs Parma Calcio",
     "margin": -0.0182,
     "legs": [
-      "Kalshi OUI « BC Olympiakos Piraeus » à 0.94 $",
-      "Kalshi NON « BC Olympiakos Piraeus » à 0.07 $"
+      "Kalshi NON « Parma Calcio » à 0.94 $",
+      "Kalshi OUI « Parma Calcio » à 0.07 $"
     ]
   },
-  "sans_cotes": 13
+  "sans_cotes": 3
 }
