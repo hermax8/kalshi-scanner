@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-05T03:01:14Z",
+  "time": "2026-12-05T07:01:02Z",
   "kalshi_series": {
     "KXEPLGAME": 25,
     "KXUCLGAME": 18,
@@ -9,58 +9,64 @@
     "KXLIGUE1GAME": 16,
     "KXATPMATCH": 0,
     "KXWTAMATCH": 0,
-    "KXNBAGAME": 14,
+    "KXNBAGAME": 13,
     "KXEUROLEAGUEGAME": 0
   },
   "errors": [],
-  "unmatched": [],
-  "matched": 18,
-  "fixtures": 24,
+  "unmatched": [
+    "Vallecano vs Bilbao (2026-12-09) ≠ PSV Eindhoven vs Atletico Madrid",
+    "Augsburg vs FC Köln (2026-12-05) ≠ FC Augsburg vs 1. FC Cologne",
+    "FC Köln vs Leipzig (2026-12-12) ≠ 1. FC Cologne vs RB Leipzig"
+  ],
+  "matched": 91,
+  "fixtures": 93,
   "opportunities": 0,
-  "kalshi_events": 144,
+  "kalshi_events": 143,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "34",
-    "132",
-    "138"
+    "17",
+    "7",
+    "8",
+    "23",
+    "35"
   ],
   "fixture_sample": {
-    "fixtureId": "id1000003472036330",
-    "participant1Id": 1643,
-    "participant2Id": 1646,
+    "fixtureId": "id1000001772221462",
+    "participant1Id": 38,
+    "participant2Id": 44,
     "sportId": 10,
-    "tournamentId": 34,
-    "seasonId": 140780,
+    "tournamentId": 17,
+    "seasonId": 140756,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-05T16:15:00.000Z",
+    "startTime": "2026-12-05T12:30:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-12-01T14:45:28.099Z",
+    "updatedAt": "2026-12-01T14:45:26.605Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "106129",
-      "10302",
+      "10918",
       "104943",
-      "102116",
-      "106177",
-      "10787",
-      "10294",
-      "101878",
-      "106181",
-      "10332"
+      "10807",
+      "101372",
+      "105317",
+      "10178",
+      "102053",
+      "101334",
+      "101826",
+      "102206"
     ]
   },
-  "oddspapi_used_this_month": 26,
+  "oddspapi_used_this_month": 27,
   "best_arb": {
-    "match": "Monaco vs Angers",
-    "margin": -0.0193,
+    "match": "Barcelona vs Celta Vigo",
+    "margin": -0.017,
     "legs": [
-      "Kalshi NON « Angers » à 0.93 $",
-      "Kalshi OUI « Angers » à 0.08 $"
+      "Kalshi NON « Celta Vigo » à 0.95 $",
+      "Kalshi OUI « Celta Vigo » à 0.06 $"
     ]
   },
-  "sans_cotes": 12
+  "sans_cotes": 20
 }
