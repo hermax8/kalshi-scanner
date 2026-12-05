@@ -1,72 +1,66 @@
 {
-  "time": "2026-12-04T23:01:02Z",
+  "time": "2026-12-05T03:01:14Z",
   "kalshi_series": {
-    "KXEPLGAME": 20,
+    "KXEPLGAME": 25,
     "KXUCLGAME": 18,
-    "KXLALIGAGAME": 20,
-    "KXSERIEAGAME": 21,
-    "KXBUNDESLIGAGAME": 18,
+    "KXLALIGAGAME": 24,
+    "KXSERIEAGAME": 24,
+    "KXBUNDESLIGAGAME": 23,
     "KXLIGUE1GAME": 16,
     "KXATPMATCH": 0,
     "KXWTAMATCH": 0,
-    "KXNBAGAME": 15,
+    "KXNBAGAME": 14,
     "KXEUROLEAGUEGAME": 0
   },
   "errors": [],
-  "unmatched": [
-    "Vallecano vs Bilbao (2026-12-09) ≠ PSV Eindhoven vs Atletico Madrid",
-    "Augsburg vs FC Köln (2026-12-05) ≠ FC Augsburg vs 1. FC Cologne",
-    "FC Köln vs Leipzig (2026-12-12) ≠ 1. FC Cologne vs RB Leipzig"
-  ],
-  "matched": 91,
-  "fixtures": 93,
+  "unmatched": [],
+  "matched": 18,
+  "fixtures": 24,
   "opportunities": 0,
-  "kalshi_events": 128,
+  "kalshi_events": 144,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "17",
-    "7",
-    "8",
-    "23",
-    "35"
+    "34",
+    "132",
+    "138"
   ],
   "fixture_sample": {
-    "fixtureId": "id1000001772221462",
-    "participant1Id": 38,
-    "participant2Id": 44,
+    "fixtureId": "id1000003472036330",
+    "participant1Id": 1643,
+    "participant2Id": 1646,
     "sportId": 10,
-    "tournamentId": 17,
-    "seasonId": 140756,
+    "tournamentId": 34,
+    "seasonId": 140780,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-05T12:30:00.000Z",
+    "startTime": "2026-12-05T16:15:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-12-01T14:45:26.605Z",
+    "updatedAt": "2026-12-01T14:45:28.099Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "101376",
-      "10170",
-      "101504",
-      "101657",
-      "1022",
-      "10970",
-      "101641",
-      "102462",
-      "10835",
-      "101539"
+      "106129",
+      "10302",
+      "104943",
+      "102116",
+      "106177",
+      "10787",
+      "10294",
+      "101878",
+      "106181",
+      "10332"
     ]
   },
-  "oddspapi_used_this_month": 25,
+  "oddspapi_used_this_month": 26,
   "best_arb": {
-    "match": "Milan vs Parma Calcio",
-    "margin": -0.0182,
+    "match": "Monaco vs Angers",
+    "margin": -0.0193,
     "legs": [
-      "Kalshi NON « Parma Calcio » à 0.94 $",
-      "Kalshi OUI « Parma Calcio » à 0.07 $"
+      "Kalshi NON « Angers » à 0.93 $",
+      "Kalshi OUI « Angers » à 0.08 $"
     ]
   },
-  "sans_cotes": 3
+  "sans_cotes": 12
 }
