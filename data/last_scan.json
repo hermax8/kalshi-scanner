@@ -1,11 +1,11 @@
 {
-  "time": "2026-12-05T23:00:59Z",
+  "time": "2026-12-06T03:00:59Z",
   "kalshi_series": {
-    "KXEPLGAME": 18,
+    "KXEPLGAME": 22,
     "KXUCLGAME": 18,
-    "KXLALIGAGAME": 20,
-    "KXSERIEAGAME": 21,
-    "KXBUNDESLIGAGAME": 17,
+    "KXLALIGAGAME": 25,
+    "KXSERIEAGAME": 26,
+    "KXBUNDESLIGAGAME": 20,
     "KXLIGUE1GAME": 11,
     "KXATPMATCH": 0,
     "KXWTAMATCH": 0,
@@ -14,59 +14,55 @@
   },
   "errors": [],
   "unmatched": [
-    "Vallecano vs Bilbao (2026-12-09) ≠ PSV Eindhoven vs Atletico Madrid",
-    "Barcelona vs Real Sociedad (2026-12-19) ≠ Arsenal FC vs Manchester United",
-    "FC Köln vs Leipzig (2026-12-12) ≠ 1. FC Cologne vs RB Leipzig"
+    "Los Angeles C vs Minnesota (2026-12-06) ≠ Minnesota Timberwolves vs LA Clippers / Oklahoma City Thunder vs Los Angeles Lakers"
   ],
-  "matched": 77,
-  "fixtures": 83,
+  "matched": 17,
+  "fixtures": 24,
   "opportunities": 0,
-  "kalshi_events": 118,
+  "kalshi_events": 135,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "17",
-    "7",
-    "8",
-    "23",
-    "35"
+    "34",
+    "132",
+    "138"
   ],
   "fixture_sample": {
-    "fixtureId": "id1000002371945452",
-    "participant1Id": 2713,
-    "participant2Id": 2696,
+    "fixtureId": "id1000003472036344",
+    "participant1Id": 1652,
+    "participant2Id": 1649,
     "sportId": 10,
-    "tournamentId": 23,
-    "seasonId": 140782,
+    "tournamentId": 34,
+    "seasonId": 140780,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-06T11:30:00.000Z",
+    "startTime": "2026-12-06T14:00:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-12-01T14:45:27.611Z",
+    "updatedAt": "2026-12-01T14:45:28.281Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "106347",
-      "10811",
-      "104563",
-      "10926",
-      "101555",
-      "10222",
-      "104683",
-      "104937",
-      "10137",
-      "106"
+      "101416",
+      "101748",
+      "10783",
+      "10911",
+      "102053",
+      "10211",
+      "101645",
+      "10494",
+      "104545",
+      "101822"
     ]
   },
-  "oddspapi_used_this_month": 31,
+  "oddspapi_used_this_month": 32,
   "best_arb": {
-    "match": "Coventry vs Aston Villa",
-    "margin": -0.0135,
+    "match": "Sacramento vs Denver",
+    "margin": -0.0256,
     "legs": [
-      "bet365 « Coventry » @ 4.00",
-      "Kalshi NON « Coventry » à 0.74 $"
+      "Kalshi NON « Sacramento » à 0.87 $",
+      "bet365 « Sacramento » @ 7.25"
     ]
   },
-  "sans_cotes": 14
+  "sans_cotes": 6
 }
