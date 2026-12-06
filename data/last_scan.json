@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-06T11:00:58Z",
+  "time": "2026-12-06T15:00:58Z",
   "kalshi_series": {
     "KXEPLGAME": 22,
     "KXUCLGAME": 18,
-    "KXLALIGAGAME": 25,
-    "KXSERIEAGAME": 26,
+    "KXLALIGAGAME": 24,
+    "KXSERIEAGAME": 25,
     "KXBUNDESLIGAGAME": 20,
     "KXLIGUE1GAME": 11,
     "KXATPMATCH": 0,
@@ -14,55 +14,60 @@
   },
   "errors": [],
   "unmatched": [
-    "Los Angeles C vs Minnesota (2026-12-06) ≠ Minnesota Timberwolves vs LA Clippers / Oklahoma City Thunder vs Los Angeles Lakers"
+    "Vallecano vs Bilbao (2026-12-09) ≠ PSV Eindhoven vs Atletico Madrid",
+    "Barcelona vs Real Sociedad (2026-12-19) ≠ Arsenal FC vs Manchester United",
+    "Fiorentina vs Bologna (2026-12-20) ≠ Nottingham Forest vs Everton FC",
+    "FC Köln vs Leipzig (2026-12-12) ≠ 1. FC Cologne vs RB Leipzig"
   ],
-  "matched": 19,
-  "fixtures": 26,
+  "matched": 75,
+  "fixtures": 77,
   "opportunities": 0,
-  "kalshi_events": 150,
+  "kalshi_events": 148,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "34",
-    "132",
-    "138"
+    "17",
+    "7",
+    "8",
+    "23",
+    "35"
   ],
   "fixture_sample": {
-    "fixtureId": "id1000003472036344",
-    "participant1Id": 1652,
-    "participant2Id": 1649,
+    "fixtureId": "id1000000872478748",
+    "participant1Id": 2825,
+    "participant2Id": 2829,
     "sportId": 10,
-    "tournamentId": 34,
-    "seasonId": 140780,
+    "tournamentId": 8,
+    "seasonId": 142176,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-06T14:00:00.000Z",
+    "startTime": "2026-12-06T15:15:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-12-01T14:45:28.281Z",
+    "updatedAt": "2026-12-01T14:45:25.901Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "107855",
-      "101412",
-      "10262",
-      "10604",
-      "102423",
-      "10272",
-      "101496",
-      "1020",
-      "101380",
-      "105317"
+      "10248",
+      "10224",
+      "101732",
+      "10616",
+      "101066",
+      "10819",
+      "10764",
+      "101720",
+      "101866",
+      "10883"
     ]
   },
-  "oddspapi_used_this_month": 34,
+  "oddspapi_used_this_month": 35,
+  "sans_cotes": 30,
   "best_arb": {
-    "match": "Sacramento vs Denver",
-    "margin": -0.0247,
+    "match": "Bayern Munich vs Slavia Prague",
+    "margin": -0.017,
     "legs": [
-      "Kalshi NON « Sacramento » à 0.88 $",
-      "Kalshi OUI « Sacramento » à 0.13 $"
+      "Kalshi NON « Slavia Prague » à 0.95 $",
+      "Kalshi OUI « Slavia Prague » à 0.06 $"
     ]
-  },
-  "sans_cotes": 19
+  }
 }
