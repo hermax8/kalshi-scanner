@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-07T07:00:59Z",
+  "time": "2026-12-07T11:01:01Z",
   "kalshi_series": {
     "KXEPLGAME": 20,
     "KXUCLGAME": 18,
@@ -13,62 +13,54 @@
     "KXEUROLEAGUEGAME": 6
   },
   "errors": [],
-  "unmatched": [
-    "Vallecano vs Bilbao (2026-12-09) ≠ PSV Eindhoven vs Atletico Madrid",
-    "Valencia vs Espanyol (2026-12-19) ≠ Venezia FC vs AC Monza",
-    "Barcelona vs Real Sociedad (2026-12-19) ≠ ACF Fiorentina vs Bologna FC / Arsenal FC vs Manchester United",
-    "FC Köln vs Leipzig (2026-12-12) ≠ 1. FC Cologne vs RB Leipzig",
-    "Mainz vs FC Köln (2026-12-19) ≠ FSV Mainz vs 1. FC Cologne / AC Milan vs Como 1907 / Venezia FC vs AC Monza"
-  ],
-  "matched": 87,
-  "fixtures": 89,
+  "unmatched": [],
+  "matched": 20,
+  "fixtures": 30,
   "opportunities": 0,
   "kalshi_events": 138,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "17",
-    "7",
-    "8",
-    "23",
-    "35"
+    "34",
+    "132",
+    "138"
   ],
   "fixture_sample": {
-    "fixtureId": "id1000002371945464",
-    "participant1Id": 2688,
-    "participant2Id": 2793,
-    "sportId": 10,
-    "tournamentId": 23,
-    "seasonId": 140782,
+    "fixtureId": "id1100013277265454",
+    "participant1Id": 3419,
+    "participant2Id": 3435,
+    "sportId": 11,
+    "tournamentId": 132,
+    "seasonId": 142074,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-07T17:30:00.000Z",
+    "startTime": "2026-12-08T00:00:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-12-01T14:45:27.774Z",
+    "updatedAt": "2026-12-07T01:48:27.857Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "10304",
-      "10779",
-      "10288",
-      "101492",
-      "101862",
-      "102238",
-      "101732",
-      "1058",
-      "10137",
-      "106315"
+      "1118098",
+      "111432",
+      "113414",
+      "115752",
+      "11466",
+      "115784",
+      "11474",
+      "11228",
+      "11280",
+      "11350"
     ]
   },
-  "oddspapi_used_this_month": 39,
+  "oddspapi_used_this_month": 40,
   "best_arb": {
-    "match": "Malaga vs Barcelona",
-    "margin": -0.0182,
+    "match": "Stade Brest 29 vs Troyes",
+    "margin": -0.0318,
     "legs": [
-      "Kalshi OUI « Malaga » à 0.07 $",
-      "Kalshi NON « Malaga » à 0.94 $"
+      "Kalshi NON « Troyes » à 0.80 $",
+      "Kalshi OUI « Troyes » à 0.21 $"
     ]
   },
-  "sans_cotes": 8
+  "sans_cotes": 18
 }
