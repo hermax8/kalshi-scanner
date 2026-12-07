@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-07T11:01:01Z",
+  "time": "2026-12-07T15:01:12Z",
   "kalshi_series": {
     "KXEPLGAME": 20,
     "KXUCLGAME": 18,
@@ -12,55 +12,21 @@
     "KXNBAGAME": 24,
     "KXEUROLEAGUEGAME": 6
   },
-  "errors": [],
+  "errors": [
+    "OddsPapi: OddsPapi /odds-by-tournaments -> HTTP 404: 404 page not found\n"
+  ],
   "unmatched": [],
-  "matched": 20,
-  "fixtures": 30,
+  "matched": 0,
+  "fixtures": 0,
   "opportunities": 0,
   "kalshi_events": 138,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "34",
-    "132",
-    "138"
+    "17",
+    "7",
+    "8",
+    "23",
+    "35"
   ],
-  "fixture_sample": {
-    "fixtureId": "id1100013277265454",
-    "participant1Id": 3419,
-    "participant2Id": 3435,
-    "sportId": 11,
-    "tournamentId": 132,
-    "seasonId": 142074,
-    "statusId": 0,
-    "hasOdds": true,
-    "startTime": "2026-12-08T00:00:00.000Z",
-    "trueStartTime": null,
-    "trueEndTime": null,
-    "updatedAt": "2026-12-07T01:48:27.857Z",
-    "_books": [
-      "bet365"
-    ],
-    "_markets": [
-      "1118098",
-      "111432",
-      "113414",
-      "115752",
-      "11466",
-      "115784",
-      "11474",
-      "11228",
-      "11280",
-      "11350"
-    ]
-  },
-  "oddspapi_used_this_month": 40,
-  "best_arb": {
-    "match": "Stade Brest 29 vs Troyes",
-    "margin": -0.0318,
-    "legs": [
-      "Kalshi NON « Troyes » à 0.80 $",
-      "Kalshi OUI « Troyes » à 0.21 $"
-    ]
-  },
-  "sans_cotes": 18
+  "oddspapi_used_this_month": 41
 }
