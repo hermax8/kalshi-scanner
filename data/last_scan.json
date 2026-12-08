@@ -1,8 +1,8 @@
 {
-  "time": "2026-12-08T19:01:04Z",
+  "time": "2026-12-08T23:01:05Z",
   "kalshi_series": {
     "KXEPLGAME": 20,
-    "KXUCLGAME": 18,
+    "KXUCLGAME": 9,
     "KXLALIGAGAME": 21,
     "KXSERIEAGAME": 20,
     "KXBUNDESLIGAGAME": 18,
@@ -12,19 +12,64 @@
     "KXNBAGAME": 20,
     "KXEUROLEAGUEGAME": 10
   },
-  "errors": [
-    "OddsPapi: OddsPapi /odds-by-tournaments -> HTTP 400: {\"error\":{\"message\":\"Invalid bookmaker(s) provided.\",\"code\":\"INVALID_PARAMETER\",\"details\":\"Invalid bookmakers: bet365. Valid bookmakers are: \"}}"
+  "errors": [],
+  "unmatched": [
+    "Vallecano vs Bilbao (2026-12-09) ≠ PSV Eindhoven vs Atletico Madrid",
+    "Valencia vs Espanyol (2026-12-19) ≠ Venezia FC vs AC Monza",
+    "Barcelona vs Real Sociedad (2026-12-19) ≠ ACF Fiorentina vs Bologna FC / Arsenal FC vs Manchester United",
+    "Bilbao vs Real Betis (2026-12-21) ≠ RC Celta de Vigo vs Atletico Madrid",
+    "FC Köln vs Leipzig (2026-12-12) ≠ 1. FC Cologne vs RB Leipzig",
+    "Mainz vs FC Köln (2026-12-19) ≠ FSV Mainz vs 1. FC Cologne / AC Milan vs Como 1907 / Venezia FC vs AC Monza"
   ],
-  "unmatched": [],
-  "matched": 0,
-  "fixtures": 0,
+  "matched": 80,
+  "fixtures": 82,
   "opportunities": 0,
-  "kalshi_events": 147,
+  "kalshi_events": 138,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "34",
-    "132",
-    "138"
+    "17",
+    "7",
+    "8",
+    "23",
+    "35"
   ],
-  "oddspapi_used_this_month": 50
+  "fixture_sample": {
+    "fixtureId": "id1000000774166068",
+    "participant1Id": 2816,
+    "participant2Id": 2704,
+    "sportId": 10,
+    "tournamentId": 7,
+    "seasonId": 140786,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-09T17:45:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-08T00:18:53.021Z",
+    "_books": [
+      "bet365"
+    ],
+    "_markets": [
+      "106169",
+      "10490",
+      "10178",
+      "102161",
+      "101428",
+      "10608",
+      "10211",
+      "10795",
+      "10336",
+      "10219"
+    ]
+  },
+  "oddspapi_used_this_month": 51,
+  "best_arb": {
+    "match": "Real Madrid vs Osasuna",
+    "margin": -0.017,
+    "legs": [
+      "Kalshi NON « Osasuna » à 0.95 $",
+      "Kalshi OUI « Osasuna » à 0.06 $"
+    ]
+  },
+  "sans_cotes": 2
 }
