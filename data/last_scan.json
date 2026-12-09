@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-09T11:01:06Z",
+  "time": "2026-12-09T15:01:04Z",
   "kalshi_series": {
     "KXEPLGAME": 20,
     "KXUCLGAME": 9,
@@ -14,58 +14,62 @@
   },
   "errors": [],
   "unmatched": [
-    "Houston vs Los Angeles C (2026-12-10) ≠ LA Clippers vs Houston Rockets",
-    "Charlotte vs Washington (2026-12-12) ≠ Charlotte Hornets vs New York Knicks / Washington Wizards vs Indiana Pacers",
-    "New York vs Miami (2026-12-12) ≠ Charlotte Hornets vs New York Knicks",
-    "Minnesota vs Phoenix (2026-12-12) ≠ Phoenix Suns vs Oklahoma City Thunder"
+    "Vallecano vs Bilbao (2026-12-09) ≠ PSV Eindhoven vs Atletico Madrid",
+    "Valencia vs Espanyol (2026-12-19) ≠ Venezia FC vs AC Monza",
+    "Barcelona vs Real Sociedad (2026-12-19) ≠ ACF Fiorentina vs Bologna FC / Arsenal FC vs Manchester United",
+    "Bilbao vs Real Betis (2026-12-21) ≠ RC Celta de Vigo vs Atletico Madrid",
+    "FC Köln vs Leipzig (2026-12-12) ≠ 1. FC Cologne vs RB Leipzig",
+    "Mainz vs FC Köln (2026-12-19) ≠ FSV Mainz vs 1. FC Cologne / AC Milan vs Como 1907 / Venezia FC vs AC Monza"
   ],
-  "matched": 22,
-  "fixtures": 28,
+  "matched": 80,
+  "fixtures": 82,
   "opportunities": 0,
   "kalshi_events": 147,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "34",
-    "132",
-    "138"
+    "17",
+    "7",
+    "8",
+    "23",
+    "35"
   ],
   "fixture_sample": {
-    "fixtureId": "id1100013873263238",
-    "participant1Id": 3514,
-    "participant2Id": 3515,
-    "sportId": 11,
-    "tournamentId": 138,
-    "seasonId": 143460,
+    "fixtureId": "id1000000774166068",
+    "participant1Id": 2816,
+    "participant2Id": 2704,
+    "sportId": 10,
+    "tournamentId": 7,
+    "seasonId": 140786,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-10T17:45:00.000Z",
+    "startTime": "2026-12-09T17:45:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-11-19T06:18:21.554Z",
+    "updatedAt": "2026-12-08T00:18:53.021Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "111616",
-      "11612",
-      "112994",
-      "111440",
-      "11482",
-      "11120",
-      "119134",
-      "11402",
-      "111410",
-      "118414"
+      "102226",
+      "10592",
+      "102116",
+      "10232",
+      "101567",
+      "10296",
+      "104943",
+      "105321",
+      "10799",
+      "10184"
     ]
   },
-  "oddspapi_used_this_month": 54,
+  "oddspapi_used_this_month": 55,
   "best_arb": {
-    "match": "BC Olympiakos Piraeus vs Panathinaikos BC",
-    "margin": -0.0154,
+    "match": "Real Madrid vs Osasuna",
+    "margin": -0.017,
     "legs": [
-      "bet365 « Panathinaikos BC » @ 1.67",
-      "Kalshi NON « Panathinaikos BC » à 0.39 $"
+      "Kalshi NON « Osasuna » à 0.95 $",
+      "Kalshi OUI « Osasuna » à 0.06 $"
     ]
   },
-  "sans_cotes": 21
+  "sans_cotes": 2
 }
