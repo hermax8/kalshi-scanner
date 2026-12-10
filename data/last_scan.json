@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-10T11:01:02Z",
+  "time": "2026-12-10T15:01:04Z",
   "kalshi_series": {
     "KXEPLGAME": 20,
     "KXUCLGAME": 0,
@@ -7,70 +7,68 @@
     "KXSERIEAGAME": 20,
     "KXBUNDESLIGAGAME": 18,
     "KXLIGUE1GAME": 8,
-    "KXATPMATCH": 8,
+    "KXATPMATCH": 7,
     "KXWTAMATCH": 0,
     "KXNBAGAME": 30,
     "KXEUROLEAGUEGAME": 10
   },
   "errors": [],
   "unmatched": [
-    "Houston vs Los Angeles C (2026-12-10) ≠ Los Angeles Lakers vs Utah Jazz / LA Clippers vs Houston Rockets",
-    "Milwaukee vs Memphis (2026-12-12) ≠ Milwaukee Bucks vs Toronto Raptors",
-    "Charlotte vs Washington (2026-12-12) ≠ Charlotte Hornets vs New York Knicks / Washington Wizards vs Indiana Pacers",
-    "Orlando vs Philadelphia (2026-12-12) ≠ Orlando Magic vs Chicago Bulls / Philadelphia 76ers vs Detroit Pistons",
-    "Golden State vs Cleveland (2026-12-12) ≠ Miami Heat vs Cleveland Cavaliers / Golden State Warriors vs Denver Nuggets",
-    "New York vs Miami (2026-12-12) ≠ Charlotte Hornets vs New York Knicks / Miami Heat vs Cleveland Cavaliers",
-    "Minnesota vs Phoenix (2026-12-12) ≠ Phoenix Suns vs Oklahoma City Thunder / Sacramento Kings vs Minnesota Timberwolves",
-    "Denver vs Utah (2026-12-12) ≠ Golden State Warriors vs Denver Nuggets / Los Angeles Lakers vs Utah Jazz",
-    "Atlanta vs Portland (2026-12-12) ≠ Dallas Mavericks vs Portland Trail Blazers"
+    "Valencia vs Espanyol (2026-12-19) ≠ Venezia FC vs AC Monza",
+    "Barcelona vs Real Sociedad (2026-12-19) ≠ ACF Fiorentina vs Bologna FC / Arsenal FC vs Manchester United",
+    "Bilbao vs Real Betis (2026-12-21) ≠ RC Celta de Vigo vs Atletico Madrid",
+    "FC Köln vs Leipzig (2026-12-12) ≠ 1. FC Cologne vs RB Leipzig",
+    "Mainz vs FC Köln (2026-12-19) ≠ FSV Mainz vs 1. FC Cologne / AC Milan vs Como 1907 / Venezia FC vs AC Monza"
   ],
-  "matched": 30,
-  "fixtures": 36,
+  "matched": 71,
+  "fixtures": 91,
   "opportunities": 0,
-  "kalshi_events": 134,
+  "kalshi_events": 133,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "34",
-    "132",
-    "138"
+    "17",
+    "7",
+    "8",
+    "23",
+    "35"
   ],
   "fixture_sample": {
-    "fixtureId": "id1100013873263238",
-    "participant1Id": 3514,
-    "participant2Id": 3515,
-    "sportId": 11,
-    "tournamentId": 138,
-    "seasonId": 143460,
+    "fixtureId": "id1000003572513374",
+    "participant1Id": 2676,
+    "participant2Id": 2530,
+    "sportId": 10,
+    "tournamentId": 35,
+    "seasonId": 140768,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-10T17:45:00.000Z",
+    "startTime": "2026-12-11T19:30:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-11-19T06:18:21.554Z",
+    "updatedAt": "2026-12-09T23:02:04.283Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "111616",
-      "11612",
-      "112994",
-      "111440",
-      "11482",
-      "11120",
-      "119134",
-      "11402",
-      "111410",
-      "118414"
+      "10219",
+      "106983",
+      "10498",
+      "10831",
+      "102236",
+      "106351",
+      "10262",
+      "1010",
+      "10764",
+      "10791"
     ]
   },
-  "oddspapi_used_this_month": 60,
+  "oddspapi_used_this_month": 61,
   "best_arb": {
-    "match": "KK Crvena zvezda Belgrade vs Valencia Basket",
-    "margin": -0.0134,
+    "match": "Malaga vs Barcelona",
+    "margin": -0.0109,
     "legs": [
-      "bet365 « Valencia Basket » @ 1.37",
-      "Kalshi NON « Valencia Basket » à 0.26 $"
+      "bet365 « Malaga » @ 21.00",
+      "Kalshi NON « Malaga » à 0.95 $"
     ]
   },
-  "sans_cotes": 9
+  "sans_cotes": 2
 }
