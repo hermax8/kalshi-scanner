@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-10T03:01:02Z",
+  "time": "2026-12-10T07:01:16Z",
   "kalshi_series": {
     "KXEPLGAME": 20,
     "KXUCLGAME": 0,
@@ -14,60 +14,61 @@
   },
   "errors": [],
   "unmatched": [
-    "Houston vs Los Angeles C (2026-12-10) ≠ LA Clippers vs Houston Rockets",
-    "Milwaukee vs Memphis (2026-12-12) ≠ Milwaukee Bucks vs Toronto Raptors",
-    "Charlotte vs Washington (2026-12-12) ≠ Charlotte Hornets vs New York Knicks / Washington Wizards vs Indiana Pacers",
-    "Orlando vs Philadelphia (2026-12-12) ≠ Orlando Magic vs Chicago Bulls",
-    "New York vs Miami (2026-12-12) ≠ Charlotte Hornets vs New York Knicks",
-    "Minnesota vs Phoenix (2026-12-12) ≠ Phoenix Suns vs Oklahoma City Thunder"
+    "Valencia vs Espanyol (2026-12-19) ≠ Venezia FC vs AC Monza",
+    "Barcelona vs Real Sociedad (2026-12-19) ≠ ACF Fiorentina vs Bologna FC / Arsenal FC vs Manchester United",
+    "Bilbao vs Real Betis (2026-12-21) ≠ RC Celta de Vigo vs Atletico Madrid",
+    "FC Köln vs Leipzig (2026-12-12) ≠ 1. FC Cologne vs RB Leipzig",
+    "Mainz vs FC Köln (2026-12-19) ≠ FSV Mainz vs 1. FC Cologne / AC Milan vs Como 1907 / Venezia FC vs AC Monza"
   ],
-  "matched": 24,
-  "fixtures": 30,
+  "matched": 71,
+  "fixtures": 91,
   "opportunities": 0,
   "kalshi_events": 134,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "34",
-    "132",
-    "138"
+    "17",
+    "7",
+    "8",
+    "23",
+    "35"
   ],
   "fixture_sample": {
-    "fixtureId": "id1100013873263238",
-    "participant1Id": 3514,
-    "participant2Id": 3515,
-    "sportId": 11,
-    "tournamentId": 138,
-    "seasonId": 143460,
+    "fixtureId": "id1000003572513374",
+    "participant1Id": 2676,
+    "participant2Id": 2530,
+    "sportId": 10,
+    "tournamentId": 35,
+    "seasonId": 140768,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-10T17:45:00.000Z",
+    "startTime": "2026-12-11T19:30:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-11-19T06:18:21.554Z",
+    "updatedAt": "2026-12-09T23:02:04.283Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "111616",
-      "11612",
-      "112994",
-      "111440",
-      "11482",
-      "11120",
-      "119134",
-      "11402",
-      "111410",
-      "118414"
+      "106347",
+      "102250",
+      "10296",
+      "101539",
+      "10294",
+      "10174",
+      "1062",
+      "104931",
+      "101543",
+      "102240"
     ]
   },
-  "oddspapi_used_this_month": 58,
+  "oddspapi_used_this_month": 59,
   "best_arb": {
-    "match": "ASVEL Lyon-Villeurbanne vs Hapoel Tel-Aviv",
-    "margin": -0.022,
+    "match": "Malaga vs Barcelona",
+    "margin": -0.0146,
     "legs": [
-      "Kalshi OUI « Hapoel Tel-Aviv » à 0.79 $",
-      "bet365 « ASVEL Lyon-Villeurbanne » @ 4.75"
+      "Kalshi NON « Barcelona » à 0.12 $",
+      "bet365 « Barcelona » @ 1.14"
     ]
   },
-  "sans_cotes": 18
+  "sans_cotes": 2
 }
