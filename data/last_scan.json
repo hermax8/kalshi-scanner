@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-11T07:01:01Z",
+  "time": "2026-12-11T11:01:06Z",
   "kalshi_series": {
     "KXEPLGAME": 20,
     "KXUCLGAME": 0,
@@ -13,62 +13,54 @@
     "KXEUROLEAGUEGAME": 4
   },
   "errors": [],
-  "unmatched": [
-    "Valencia vs Espanyol (2026-12-19) ≠ Venezia FC vs AC Monza",
-    "Barcelona vs Real Sociedad (2026-12-19) ≠ ACF Fiorentina vs Bologna FC / Arsenal FC vs Manchester United",
-    "Bilbao vs Real Betis (2026-12-21) ≠ RC Celta de Vigo vs Atletico Madrid",
-    "FC Köln vs Leipzig (2026-12-12) ≠ 1. FC Cologne vs RB Leipzig",
-    "Mainz vs FC Köln (2026-12-19) ≠ FSV Mainz vs 1. FC Cologne / AC Milan vs Como 1907 / Venezia FC vs AC Monza"
-  ],
-  "matched": 71,
-  "fixtures": 91,
+  "unmatched": [],
+  "matched": 12,
+  "fixtures": 17,
   "opportunities": 0,
   "kalshi_events": 122,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "17",
-    "7",
-    "8",
-    "23",
-    "35"
+    "34",
+    "132",
+    "138"
   ],
   "fixture_sample": {
-    "fixtureId": "id1000003572513374",
-    "participant1Id": 2676,
-    "participant2Id": 2530,
-    "sportId": 10,
-    "tournamentId": 35,
-    "seasonId": 140768,
+    "fixtureId": "id1100013873263248",
+    "participant1Id": 1149035,
+    "participant2Id": 6678,
+    "sportId": 11,
+    "tournamentId": 138,
+    "seasonId": 143460,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-11T19:30:00.000Z",
+    "startTime": "2026-12-11T16:00:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-12-09T23:02:04.283Z",
+    "updatedAt": "2026-11-19T09:04:18.565Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "10211",
-      "1010",
-      "104943",
-      "10877",
-      "1074",
-      "10779",
-      "10174",
-      "10604",
-      "102423",
-      "102095"
+      "11432",
+      "111050",
+      "111398",
+      "11422",
+      "111436",
+      "1118096",
+      "11600",
+      "11162",
+      "115992",
+      "115960"
     ]
   },
-  "oddspapi_used_this_month": 65,
+  "oddspapi_used_this_month": 66,
   "best_arb": {
-    "match": "Manchester City vs Hull City",
-    "margin": -0.0182,
+    "match": "Lyon vs Marseille",
+    "margin": -0.0297,
     "legs": [
-      "Kalshi NON « Hull City » à 0.94 $",
-      "Kalshi OUI « Hull City » à 0.07 $"
+      "Kalshi NON « Tie » à 0.74 $",
+      "bet365 « Nul » @ 3.75"
     ]
   },
-  "sans_cotes": 2
+  "sans_cotes": 28
 }
