@@ -1,74 +1,66 @@
 {
-  "time": "2026-12-11T15:01:02Z",
+  "time": "2026-12-11T19:01:01Z",
   "kalshi_series": {
     "KXEPLGAME": 20,
     "KXUCLGAME": 0,
     "KXLALIGAGAME": 20,
     "KXSERIEAGAME": 20,
     "KXBUNDESLIGAGAME": 18,
-    "KXLIGUE1GAME": 8,
-    "KXATPMATCH": 3,
+    "KXLIGUE1GAME": 9,
+    "KXATPMATCH": 2,
     "KXWTAMATCH": 0,
     "KXNBAGAME": 28,
-    "KXEUROLEAGUEGAME": 4
+    "KXEUROLEAGUEGAME": 3
   },
   "errors": [],
-  "unmatched": [
-    "Valencia vs Espanyol (2026-12-19) ≠ Venezia FC vs AC Monza",
-    "Barcelona vs Real Sociedad (2026-12-19) ≠ ACF Fiorentina vs Bologna FC / Arsenal FC vs Manchester United",
-    "Bilbao vs Real Betis (2026-12-21) ≠ RC Celta de Vigo vs Atletico Madrid",
-    "FC Köln vs Leipzig (2026-12-12) ≠ 1. FC Cologne vs RB Leipzig",
-    "Mainz vs FC Köln (2026-12-19) ≠ FSV Mainz vs 1. FC Cologne / AC Milan vs Como 1907 / Venezia FC vs AC Monza"
-  ],
-  "matched": 71,
-  "fixtures": 91,
+  "unmatched": [],
+  "matched": 12,
+  "fixtures": 16,
   "opportunities": 0,
-  "kalshi_events": 121,
+  "kalshi_events": 120,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "17",
-    "7",
-    "8",
-    "23",
-    "35"
+    "34",
+    "132",
+    "138"
   ],
   "fixture_sample": {
-    "fixtureId": "id1000003572513374",
-    "participant1Id": 2676,
-    "participant2Id": 2530,
-    "sportId": 10,
-    "tournamentId": 35,
-    "seasonId": 140768,
+    "fixtureId": "id1100013873263250",
+    "participant1Id": 3508,
+    "participant2Id": 3501,
+    "sportId": 11,
+    "tournamentId": 138,
+    "seasonId": 143460,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-11T19:30:00.000Z",
+    "startTime": "2026-12-11T19:15:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-12-09T23:02:04.283Z",
+    "updatedAt": "2026-12-11T18:57:34.858Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "101488",
-      "105373",
-      "102044",
-      "10835",
-      "10911",
-      "106141",
-      "102248",
-      "101428",
-      "106327",
-      "10584"
+      "118410",
+      "113008",
+      "111438",
+      "114568",
+      "119134",
+      "113006",
+      "111592",
+      "11348",
+      "11442",
+      "11326"
     ]
   },
-  "oddspapi_used_this_month": 67,
+  "oddspapi_used_this_month": 68,
   "best_arb": {
-    "match": "Real Madrid vs Osasuna",
-    "margin": -0.0158,
+    "match": "FC Barcelona vs KK Partizan Belgrade",
+    "margin": -0.0275,
     "legs": [
-      "Kalshi NON « Osasuna » à 0.96 $",
-      "Kalshi OUI « Osasuna » à 0.05 $"
+      "Kalshi OUI « KK Partizan Belgrade » à 0.68 $",
+      "bet365 « FC Barcelona » @ 3.10"
     ]
   },
-  "sans_cotes": 2
+  "sans_cotes": 28
 }
