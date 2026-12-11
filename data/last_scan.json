@@ -1,66 +1,70 @@
 {
-  "time": "2026-12-11T19:01:01Z",
+  "time": "2026-12-11T23:01:02Z",
   "kalshi_series": {
     "KXEPLGAME": 20,
     "KXUCLGAME": 0,
-    "KXLALIGAGAME": 20,
-    "KXSERIEAGAME": 20,
-    "KXBUNDESLIGAGAME": 18,
-    "KXLIGUE1GAME": 9,
-    "KXATPMATCH": 2,
+    "KXLALIGAGAME": 19,
+    "KXSERIEAGAME": 19,
+    "KXBUNDESLIGAGAME": 17,
+    "KXLIGUE1GAME": 8,
+    "KXATPMATCH": 0,
     "KXWTAMATCH": 0,
-    "KXNBAGAME": 28,
-    "KXEUROLEAGUEGAME": 3
+    "KXNBAGAME": 30,
+    "KXEUROLEAGUEGAME": 0
   },
   "errors": [],
-  "unmatched": [],
-  "matched": 12,
-  "fixtures": 16,
+  "unmatched": [
+    "FC Köln vs Leipzig (2026-12-12) ≠ 1. FC Cologne vs RB Leipzig",
+    "Mainz vs FC Köln (2026-12-19) ≠ FSV Mainz vs 1. FC Cologne / AC Milan vs Como 1907 / Venezia FC vs AC Monza"
+  ],
+  "matched": 73,
+  "fixtures": 93,
   "opportunities": 0,
-  "kalshi_events": 120,
+  "kalshi_events": 113,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "34",
-    "132",
-    "138"
+    "17",
+    "7",
+    "8",
+    "23",
+    "35"
   ],
   "fixture_sample": {
-    "fixtureId": "id1100013873263250",
-    "participant1Id": 3508,
-    "participant2Id": 3501,
-    "sportId": 11,
-    "tournamentId": 138,
-    "seasonId": 143460,
+    "fixtureId": "id1000000872478776",
+    "participant1Id": 2849,
+    "participant2Id": 2885,
+    "sportId": 10,
+    "tournamentId": 8,
+    "seasonId": 142176,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-11T19:15:00.000Z",
+    "startTime": "2026-12-12T13:00:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-12-11T18:57:34.858Z",
+    "updatedAt": "2026-11-24T18:45:25.453Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "118410",
-      "113008",
-      "111438",
-      "114568",
-      "119134",
-      "113006",
-      "111592",
-      "11348",
-      "11442",
-      "11326"
+      "102074",
+      "10170",
+      "106",
+      "10306",
+      "10272",
+      "1052",
+      "1072",
+      "10314",
+      "10823",
+      "10835"
     ]
   },
-  "oddspapi_used_this_month": 68,
+  "oddspapi_used_this_month": 69,
   "best_arb": {
-    "match": "FC Barcelona vs KK Partizan Belgrade",
-    "margin": -0.0275,
+    "match": "Manchester City vs Hull City",
+    "margin": -0.0182,
     "legs": [
-      "Kalshi OUI « KK Partizan Belgrade » à 0.68 $",
-      "bet365 « FC Barcelona » @ 3.10"
+      "Kalshi NON « Hull City » à 0.94 $",
+      "Kalshi OUI « Hull City » à 0.07 $"
     ]
-  },
-  "sans_cotes": 28
+  }
 }
