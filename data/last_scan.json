@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-12T07:00:59Z",
+  "time": "2026-12-12T11:01:02Z",
   "kalshi_series": {
     "KXEPLGAME": 27,
     "KXUCLGAME": 0,
@@ -14,58 +14,61 @@
   },
   "errors": [],
   "unmatched": [
-    "FC Köln vs Leipzig (2026-12-12) ≠ 1. FC Cologne vs RB Leipzig",
-    "Mainz vs FC Köln (2026-12-19) ≠ FSV Mainz vs 1. FC Cologne / AC Milan vs Como 1907 / Venezia FC vs AC Monza"
+    "Toronto vs Charlotte (2026-12-14) ≠ Washington Wizards vs Charlotte Hornets",
+    "Washington vs Boston (2026-12-14) ≠ Washington Wizards vs Charlotte Hornets",
+    "Golden State vs Memphis (2026-12-14) ≠ Cleveland Cavaliers vs Golden State Warriors",
+    "Miami vs Chicago (2026-12-14) ≠ Miami Heat vs New York Knicks",
+    "New York vs Houston (2026-12-14) ≠ Miami Heat vs New York Knicks",
+    "Atlanta vs Phoenix (2026-12-14) ≠ Phoenix Suns vs Minnesota Timberwolves / Portland Trail Blazers vs Atlanta Hawks",
+    "Minnesota vs Utah (2026-12-14) ≠ Phoenix Suns vs Minnesota Timberwolves / Utah Jazz vs Denver Nuggets"
   ],
-  "matched": 73,
-  "fixtures": 93,
+  "matched": 17,
+  "fixtures": 20,
   "opportunities": 0,
   "kalshi_events": 129,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "17",
-    "7",
-    "8",
-    "23",
-    "35"
+    "34",
+    "132",
+    "138"
   ],
   "fixture_sample": {
-    "fixtureId": "id1000000872478776",
-    "participant1Id": 2849,
-    "participant2Id": 2885,
+    "fixtureId": "id1000003472036360",
+    "participant1Id": 1644,
+    "participant2Id": 6070,
     "sportId": 10,
-    "tournamentId": 8,
-    "seasonId": 142176,
+    "tournamentId": 34,
+    "seasonId": 140780,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-12T13:00:00.000Z",
+    "startTime": "2026-12-12T16:15:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-11-24T18:45:25.453Z",
+    "updatedAt": "2026-12-10T00:02:00.181Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "10807",
-      "10176",
-      "10610",
-      "106157",
-      "107057",
-      "10616",
-      "10600",
-      "1074",
-      "10598",
-      "1068"
+      "10216",
+      "10246",
+      "102250",
+      "10500",
+      "1076",
+      "10767",
+      "10604",
+      "102462",
+      "106197",
+      "10815"
     ]
   },
-  "oddspapi_used_this_month": 71,
+  "oddspapi_used_this_month": 72,
   "best_arb": {
-    "match": "Manchester City vs Hull City",
-    "margin": -0.0182,
+    "match": "Philadelphia vs Orlando",
+    "margin": -0.0159,
     "legs": [
-      "Kalshi NON « Hull City » à 0.94 $",
-      "Kalshi OUI « Hull City » à 0.07 $"
+      "Kalshi OUI « Philadelphia » à 0.55 $",
+      "bet365 « Orlando » @ 2.28"
     ]
   },
-  "sans_cotes": 7
+  "sans_cotes": 21
 }
