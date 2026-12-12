@@ -1,73 +1,75 @@
 {
-  "time": "2026-12-12T15:01:04Z",
+  "time": "2026-12-12T19:01:11Z",
   "kalshi_series": {
-    "KXEPLGAME": 27,
+    "KXEPLGAME": 24,
     "KXUCLGAME": 0,
-    "KXLALIGAGAME": 19,
-    "KXSERIEAGAME": 19,
-    "KXBUNDESLIGAGAME": 17,
-    "KXLIGUE1GAME": 8,
+    "KXLALIGAGAME": 17,
+    "KXBUNDESLIGAGAME": 13,
     "KXATPMATCH": 2,
-    "KXWTAMATCH": 0,
-    "KXNBAGAME": 30,
-    "KXEUROLEAGUEGAME": 7
+    "KXNBAGAME": 30
   },
-  "errors": [],
-  "unmatched": [
-    "Liverpool vs Leeds United (2026-12-12) ≠ Crystal Palace vs Manchester United",
-    "Cagliari vs Venezia (2026-12-12) ≠ Atletico Madrid vs Valencia CF",
-    "Stuttgart vs Union Berlin (2026-12-12) ≠ TSG Hoffenheim vs Bayern Munich",
-    "Mainz vs FC Köln (2026-12-19) ≠ FSV Mainz vs 1. FC Cologne / AC Milan vs Como 1907 / Venezia FC vs AC Monza"
+  "errors": [
+    "Kalshi KXSERIEAGAME: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXSERIEAGAME&status=open&with_nested_markets=true&limit=200",
+    "Kalshi KXLIGUE1GAME: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXLIGUE1GAME&status=open&with_nested_markets=true&limit=200",
+    "Kalshi KXWTAMATCH: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXWTAMATCH&status=open&with_nested_markets=true&limit=200",
+    "Kalshi KXEUROLEAGUEGAME: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXEUROLEAGUEGAME&status=open&with_nested_markets=true&limit=200"
   ],
-  "matched": 65,
-  "fixtures": 84,
+  "unmatched": [
+    "Toronto vs Charlotte (2026-12-14) ≠ Washington Wizards vs Charlotte Hornets",
+    "Washington vs Boston (2026-12-14) ≠ Washington Wizards vs Charlotte Hornets",
+    "Golden State vs Memphis (2026-12-14) ≠ Cleveland Cavaliers vs Golden State Warriors",
+    "Miami vs Chicago (2026-12-14) ≠ Miami Heat vs New York Knicks",
+    "New York vs Houston (2026-12-14) ≠ Miami Heat vs New York Knicks",
+    "Atlanta vs Phoenix (2026-12-14) ≠ Phoenix Suns vs Minnesota Timberwolves / Portland Trail Blazers vs Atlanta Hawks",
+    "Minnesota vs Utah (2026-12-14) ≠ Phoenix Suns vs Minnesota Timberwolves / Utah Jazz vs Denver Nuggets"
+  ],
+  "matched": 9,
+  "fixtures": 19,
   "opportunities": 0,
-  "kalshi_events": 129,
+  "kalshi_events": 86,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "17",
-    "7",
-    "8",
-    "23",
-    "35"
+    "34",
+    "132",
+    "138"
   ],
   "fixture_sample": {
-    "fixtureId": "id1000000872478784",
-    "participant1Id": 2819,
-    "participant2Id": 2818,
+    "fixtureId": "id1000003472036346",
+    "participant1Id": 1684,
+    "participant2Id": 1659,
     "sportId": 10,
-    "tournamentId": 8,
-    "seasonId": 142176,
+    "tournamentId": 34,
+    "seasonId": 140780,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-12T15:15:00.000Z",
+    "startTime": "2026-12-12T19:45:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-12-12T14:41:37.834Z",
+    "updatedAt": "2026-12-12T18:56:37.859Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "106193",
-      "106189",
-      "10600",
-      "1062",
-      "1014",
-      "105337",
-      "102050",
-      "10616",
-      "10795",
-      "101436"
+      "10290",
+      "10328",
+      "1078",
+      "104545",
+      "10314",
+      "106339",
+      "106153",
+      "104943",
+      "1010",
+      "1012"
     ]
   },
-  "oddspapi_used_this_month": 73,
-  "sans_cotes": 13,
+  "oddspapi_used_this_month": 74,
   "best_arb": {
-    "match": "Malaga vs Barcelona",
-    "margin": -0.017,
+    "match": "Philadelphia vs Orlando",
+    "margin": -0.0334,
     "legs": [
-      "Kalshi OUI « Malaga » à 0.06 $",
-      "Kalshi NON « Malaga » à 0.95 $"
+      "Kalshi NON « Orlando » à 0.55 $",
+      "bet365 « Orlando » @ 2.19"
     ]
-  }
+  },
+  "sans_cotes": 14
 }
