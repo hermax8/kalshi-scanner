@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-13T07:00:59Z",
+  "time": "2026-12-13T11:00:59Z",
   "kalshi_series": {
     "KXEPLGAME": 26,
     "KXUCLGAME": 0,
@@ -14,56 +14,62 @@
   },
   "errors": [],
   "unmatched": [
-    "Mainz vs FC Köln (2026-12-19) ≠ FSV Mainz vs 1. FC Cologne / AC Milan vs Como 1907 / Venezia FC vs AC Monza"
+    "Los Angeles C vs San Antonio (2026-12-13) ≠ San Antonio Spurs vs LA Clippers",
+    "Brooklyn vs Detroit (2026-12-14) ≠ Brooklyn Nets vs Boston Celtics / Indiana Pacers vs Detroit Pistons",
+    "Toronto vs Charlotte (2026-12-14) ≠ Oklahoma City Thunder vs Toronto Raptors",
+    "Washington vs Boston (2026-12-14) ≠ Brooklyn Nets vs Boston Celtics",
+    "Miami vs Chicago (2026-12-14) ≠ Chicago Bulls vs Houston Rockets",
+    "New York vs Houston (2026-12-14) ≠ Chicago Bulls vs Houston Rockets",
+    "New Orleans vs Los Angeles L (2026-12-14) ≠ Sacramento Kings vs New Orleans Pelicans",
+    "San Antonio vs Cleveland (2026-12-15) ≠ San Antonio Spurs vs LA Clippers"
   ],
-  "matched": 68,
-  "fixtures": 87,
+  "matched": 8,
+  "fixtures": 13,
   "opportunities": 0,
   "kalshi_events": 117,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "17",
-    "7",
-    "8",
-    "23",
-    "35"
+    "34",
+    "132",
+    "138"
   ],
   "fixture_sample": {
-    "fixtureId": "id1000002371945478",
-    "participant1Id": 2699,
-    "participant2Id": 2702,
+    "fixtureId": "id1000003472036354",
+    "participant1Id": 1656,
+    "participant2Id": 1643,
     "sportId": 10,
-    "tournamentId": 23,
-    "seasonId": 140782,
+    "tournamentId": 34,
+    "seasonId": 140780,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-13T11:30:00.000Z",
+    "startTime": "2026-12-13T14:00:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-12-11T03:01:59.522Z",
+    "updatedAt": "2026-12-11T02:01:55.029Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "10292",
-      "106149",
-      "1080",
-      "102222",
-      "10492",
-      "102220",
-      "1086",
-      "106125",
-      "106",
-      "105353"
+      "10248",
+      "10260",
+      "102240",
+      "10216",
+      "102423",
+      "10815",
+      "106145",
+      "10314",
+      "101905",
+      "10256"
     ]
   },
-  "oddspapi_used_this_month": 77,
+  "oddspapi_used_this_month": 78,
   "best_arb": {
-    "match": "Barcelona vs Real Sociedad",
-    "margin": -0.017,
+    "match": "Houston vs Chicago",
+    "margin": -0.0318,
     "legs": [
-      "Kalshi NON « Real Sociedad » à 0.95 $",
-      "Kalshi OUI « Real Sociedad » à 0.06 $"
+      "Kalshi NON « Houston » à 0.21 $",
+      "Kalshi OUI « Houston » à 0.80 $"
     ]
-  }
+  },
+  "sans_cotes": 31
 }
