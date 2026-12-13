@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-13T03:01:03Z",
+  "time": "2026-12-13T07:00:59Z",
   "kalshi_series": {
     "KXEPLGAME": 26,
     "KXUCLGAME": 0,
@@ -9,57 +9,61 @@
     "KXLIGUE1GAME": 3,
     "KXATPMATCH": 1,
     "KXWTAMATCH": 0,
-    "KXNBAGAME": 40,
+    "KXNBAGAME": 34,
     "KXEUROLEAGUEGAME": 10
   },
   "errors": [],
-  "unmatched": [],
-  "matched": 3,
-  "fixtures": 7,
+  "unmatched": [
+    "Mainz vs FC Köln (2026-12-19) ≠ FSV Mainz vs 1. FC Cologne / AC Milan vs Como 1907 / Venezia FC vs AC Monza"
+  ],
+  "matched": 68,
+  "fixtures": 87,
   "opportunities": 0,
-  "kalshi_events": 123,
+  "kalshi_events": 117,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "34",
-    "132",
-    "138"
+    "17",
+    "7",
+    "8",
+    "23",
+    "35"
   ],
   "fixture_sample": {
-    "fixtureId": "id1000003472036354",
-    "participant1Id": 1656,
-    "participant2Id": 1643,
+    "fixtureId": "id1000002371945478",
+    "participant1Id": 2699,
+    "participant2Id": 2702,
     "sportId": 10,
-    "tournamentId": 34,
-    "seasonId": 140780,
+    "tournamentId": 23,
+    "seasonId": 140782,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-13T14:00:00.000Z",
+    "startTime": "2026-12-13T11:30:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-12-11T02:01:55.029Z",
+    "updatedAt": "2026-12-11T03:01:59.522Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "10831",
-      "10791",
-      "10290",
-      "10248",
-      "104937",
-      "10930",
-      "10164",
-      "105333",
-      "10799",
-      "101543"
+      "10292",
+      "106149",
+      "1080",
+      "102222",
+      "10492",
+      "102220",
+      "1086",
+      "106125",
+      "106",
+      "105353"
     ]
   },
-  "oddspapi_used_this_month": 76,
+  "oddspapi_used_this_month": 77,
   "best_arb": {
-    "match": "Stade Rennais vs Monaco",
-    "margin": -0.0353,
+    "match": "Barcelona vs Real Sociedad",
+    "margin": -0.017,
     "legs": [
-      "Kalshi NON « Tie » à 0.75 $",
-      "Kalshi OUI « Tie » à 0.26 $"
+      "Kalshi NON « Real Sociedad » à 0.95 $",
+      "Kalshi OUI « Real Sociedad » à 0.06 $"
     ]
   }
 }
