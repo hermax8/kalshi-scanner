@@ -1,7 +1,7 @@
 {
-  "time": "2026-12-12T23:00:58Z",
+  "time": "2026-12-13T03:01:03Z",
   "kalshi_series": {
-    "KXEPLGAME": 23,
+    "KXEPLGAME": 26,
     "KXUCLGAME": 0,
     "KXLALIGAGAME": 15,
     "KXSERIEAGAME": 16,
@@ -9,61 +9,57 @@
     "KXLIGUE1GAME": 3,
     "KXATPMATCH": 1,
     "KXWTAMATCH": 0,
-    "KXNBAGAME": 30,
-    "KXEUROLEAGUEGAME": 7
+    "KXNBAGAME": 40,
+    "KXEUROLEAGUEGAME": 10
   },
   "errors": [],
-  "unmatched": [
-    "Mainz vs FC Köln (2026-12-19) ≠ FSV Mainz vs 1. FC Cologne / AC Milan vs Como 1907 / Venezia FC vs AC Monza"
-  ],
-  "matched": 65,
-  "fixtures": 87,
+  "unmatched": [],
+  "matched": 3,
+  "fixtures": 7,
   "opportunities": 0,
-  "kalshi_events": 107,
+  "kalshi_events": 123,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "17",
-    "7",
-    "8",
-    "23",
-    "35"
+    "34",
+    "132",
+    "138"
   ],
   "fixture_sample": {
-    "fixtureId": "id1000002371945478",
-    "participant1Id": 2699,
-    "participant2Id": 2702,
+    "fixtureId": "id1000003472036354",
+    "participant1Id": 1656,
+    "participant2Id": 1643,
     "sportId": 10,
-    "tournamentId": 23,
-    "seasonId": 140782,
+    "tournamentId": 34,
+    "seasonId": 140780,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-13T11:30:00.000Z",
+    "startTime": "2026-12-13T14:00:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-12-11T03:01:59.522Z",
+    "updatedAt": "2026-12-11T02:01:55.029Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "106",
-      "10246",
-      "101535",
-      "107057",
-      "10616",
-      "105353",
-      "106363",
-      "10296",
-      "101034",
-      "10224"
+      "10831",
+      "10791",
+      "10290",
+      "10248",
+      "104937",
+      "10930",
+      "10164",
+      "105333",
+      "10799",
+      "101543"
     ]
   },
-  "oddspapi_used_this_month": 75,
+  "oddspapi_used_this_month": 76,
   "best_arb": {
-    "match": "Inter vs Torino",
-    "margin": -0.0193,
+    "match": "Stade Rennais vs Monaco",
+    "margin": -0.0353,
     "legs": [
-      "Kalshi NON « Torino » à 0.93 $",
-      "Kalshi OUI « Torino » à 0.08 $"
+      "Kalshi NON « Tie » à 0.75 $",
+      "Kalshi OUI « Tie » à 0.26 $"
     ]
   }
 }
