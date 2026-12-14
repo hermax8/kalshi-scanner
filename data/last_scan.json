@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-14T19:01:02Z",
+  "time": "2026-12-14T23:01:04Z",
   "kalshi_series": {
-    "KXEPLGAME": 21,
+    "KXEPLGAME": 20,
     "KXUCLGAME": 0,
-    "KXLALIGAGAME": 11,
-    "KXSERIEAGAME": 12,
+    "KXLALIGAGAME": 10,
+    "KXSERIEAGAME": 10,
     "KXBUNDESLIGAGAME": 9,
     "KXLIGUE1GAME": 0,
     "KXATPMATCH": 0,
@@ -14,65 +14,56 @@
   },
   "errors": [],
   "unmatched": [
-    "Cleveland vs Orlando (2026-12-16) ≠ Orlando Magic vs Philadelphia 76ers",
-    "Golden State vs Indiana (2026-12-16) ≠ Memphis Grizzlies vs Golden State Warriors",
-    "Los Angeles C vs Charlotte (2026-12-16) ≠ Charlotte Hornets vs Toronto Raptors / Los Angeles Lakers vs New Orleans Pelicans",
-    "Phoenix vs Detroit (2026-12-16) ≠ Detroit Pistons vs Brooklyn Nets / Phoenix Suns vs Atlanta Hawks",
-    "Dallas vs Brooklyn (2026-12-16) ≠ Detroit Pistons vs Brooklyn Nets / Dallas Mavericks vs Milwaukee Bucks",
-    "San Antonio vs Toronto (2026-12-16) ≠ Charlotte Hornets vs Toronto Raptors",
-    "Miami vs Memphis (2026-12-16) ≠ Chicago Bulls vs Miami Heat / Memphis Grizzlies vs Golden State Warriors",
-    "New York vs New Orleans (2026-12-16) ≠ Houston Rockets vs New York Knicks / Los Angeles Lakers vs New Orleans Pelicans",
-    "Utah vs Chicago (2026-12-16) ≠ Chicago Bulls vs Miami Heat / Utah Jazz vs Minnesota Timberwolves",
-    "Milwaukee vs Houston (2026-12-16) ≠ Dallas Mavericks vs Milwaukee Bucks / Houston Rockets vs New York Knicks",
-    "Los Angeles L vs Minnesota (2026-12-16) ≠ Utah Jazz vs Minnesota Timberwolves / Los Angeles Lakers vs New Orleans Pelicans"
+    "Mainz vs FC Köln (2026-12-19) ≠ FSV Mainz vs 1. FC Cologne / AC Milan vs Como 1907 / Venezia FC vs AC Monza"
   ],
-  "matched": 22,
-  "fixtures": 34,
+  "matched": 48,
+  "fixtures": 96,
   "opportunities": 0,
-  "kalshi_events": 96,
+  "kalshi_events": 92,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "34",
-    "132",
-    "138"
+    "17",
+    "7",
+    "8",
+    "23",
+    "35"
   ],
   "fixture_sample": {
-    "fixtureId": "id1100013273719884",
-    "participant1Id": 3430,
-    "participant2Id": 3433,
-    "sportId": 11,
-    "tournamentId": 132,
-    "seasonId": 142074,
+    "fixtureId": "id1000002371945492",
+    "participant1Id": 2801,
+    "participant2Id": 2699,
+    "sportId": 10,
+    "tournamentId": 23,
+    "seasonId": 140782,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-15T00:00:00.000Z",
+    "startTime": "2026-12-18T17:30:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-12-14T02:47:34.515Z",
+    "updatedAt": "2026-11-24T18:45:24.639Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "113084",
-      "119130",
-      "111608",
-      "111470",
-      "111072",
-      "116012",
-      "111456",
-      "11624",
-      "111634",
-      "11444"
+      "10831",
+      "10592",
+      "10799",
+      "1014",
+      "10143",
+      "1084",
+      "101902",
+      "104",
+      "101",
+      "10811"
     ]
   },
-  "oddspapi_used_this_month": 86,
+  "oddspapi_used_this_month": 87,
   "best_arb": {
-    "match": "Miami vs Chicago",
-    "margin": -0.0262,
+    "match": "Barcelona vs Real Sociedad",
+    "margin": -0.017,
     "legs": [
-      "Kalshi NON « Miami » à 0.26 $",
-      "Kalshi NON « Chicago » à 0.74 $"
+      "Kalshi NON « Real Sociedad » à 0.95 $",
+      "Kalshi OUI « Real Sociedad » à 0.06 $"
     ]
-  },
-  "sans_cotes": 10
+  }
 }
