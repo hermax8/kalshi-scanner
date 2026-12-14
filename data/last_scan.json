@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-14T07:01:02Z",
+  "time": "2026-12-14T11:01:04Z",
   "kalshi_series": {
     "KXEPLGAME": 21,
     "KXUCLGAME": 0,
@@ -14,56 +14,65 @@
   },
   "errors": [],
   "unmatched": [
-    "Mainz vs FC Köln (2026-12-19) ≠ FSV Mainz vs 1. FC Cologne / AC Milan vs Como 1907 / Venezia FC vs AC Monza"
+    "Cleveland vs Orlando (2026-12-16) ≠ Orlando Magic vs Philadelphia 76ers",
+    "Golden State vs Indiana (2026-12-16) ≠ Memphis Grizzlies vs Golden State Warriors",
+    "Los Angeles C vs Charlotte (2026-12-16) ≠ Charlotte Hornets vs Toronto Raptors / Los Angeles Lakers vs New Orleans Pelicans",
+    "Phoenix vs Detroit (2026-12-16) ≠ Detroit Pistons vs Brooklyn Nets / Phoenix Suns vs Atlanta Hawks",
+    "Dallas vs Brooklyn (2026-12-16) ≠ Detroit Pistons vs Brooklyn Nets / Dallas Mavericks vs Milwaukee Bucks",
+    "San Antonio vs Toronto (2026-12-16) ≠ Charlotte Hornets vs Toronto Raptors",
+    "Miami vs Memphis (2026-12-16) ≠ Chicago Bulls vs Miami Heat / Memphis Grizzlies vs Golden State Warriors",
+    "New York vs New Orleans (2026-12-16) ≠ Houston Rockets vs New York Knicks / Los Angeles Lakers vs New Orleans Pelicans",
+    "Utah vs Chicago (2026-12-16) ≠ Chicago Bulls vs Miami Heat / Utah Jazz vs Minnesota Timberwolves",
+    "Milwaukee vs Houston (2026-12-16) ≠ Dallas Mavericks vs Milwaukee Bucks / Houston Rockets vs New York Knicks",
+    "Los Angeles L vs Minnesota (2026-12-16) ≠ Utah Jazz vs Minnesota Timberwolves / Los Angeles Lakers vs New Orleans Pelicans"
   ],
-  "matched": 52,
-  "fixtures": 100,
+  "matched": 12,
+  "fixtures": 24,
   "opportunities": 0,
   "kalshi_events": 96,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "17",
-    "7",
-    "8",
-    "23",
-    "35"
+    "34",
+    "132",
+    "138"
   ],
   "fixture_sample": {
-    "fixtureId": "id1000002371945466",
-    "participant1Id": 2686,
-    "participant2Id": 2713,
-    "sportId": 10,
-    "tournamentId": 23,
-    "seasonId": 140782,
+    "fixtureId": "id1100013273719884",
+    "participant1Id": 3430,
+    "participant2Id": 3433,
+    "sportId": 11,
+    "tournamentId": 132,
+    "seasonId": 142074,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-14T17:30:00.000Z",
+    "startTime": "2026-12-15T00:00:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-12-12T01:01:58.547Z",
+    "updatedAt": "2026-12-14T02:47:34.515Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "104",
-      "10168",
-      "10300",
-      "1010",
-      "101555",
-      "106307",
-      "101936",
-      "106319",
-      "10264",
-      "1018"
+      "111590",
+      "114624",
+      "119118",
+      "111670",
+      "11608",
+      "11474",
+      "11628",
+      "111484",
+      "111076",
+      "111466"
     ]
   },
-  "oddspapi_used_this_month": 83,
+  "oddspapi_used_this_month": 84,
   "best_arb": {
-    "match": "Barcelona vs Real Sociedad",
-    "margin": -0.017,
+    "match": "Washington vs Boston",
+    "margin": -0.0146,
     "legs": [
-      "Kalshi NON « Real Sociedad » à 0.95 $",
-      "Kalshi OUI « Real Sociedad » à 0.06 $"
+      "Kalshi OUI « Boston » à 0.77 $",
+      "bet365 « Washington » @ 4.50"
     ]
-  }
+  },
+  "sans_cotes": 20
 }
