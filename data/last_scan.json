@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-13T23:01:01Z",
+  "time": "2026-12-14T03:00:58Z",
   "kalshi_series": {
     "KXEPLGAME": 21,
     "KXUCLGAME": 0,
@@ -9,61 +9,60 @@
     "KXLIGUE1GAME": 0,
     "KXATPMATCH": 0,
     "KXWTAMATCH": 0,
-    "KXNBAGAME": 33,
-    "KXEUROLEAGUEGAME": 10
+    "KXNBAGAME": 30,
+    "KXEUROLEAGUEGAME": 14
   },
   "errors": [],
   "unmatched": [
-    "Mainz vs FC Köln (2026-12-19) ≠ FSV Mainz vs 1. FC Cologne / AC Milan vs Como 1907 / Venezia FC vs AC Monza"
+    "Cleveland vs Orlando (2026-12-16) ≠ Orlando Magic vs Philadelphia 76ers"
   ],
-  "matched": 52,
-  "fixtures": 100,
+  "matched": 1,
+  "fixtures": 14,
   "opportunities": 0,
-  "kalshi_events": 96,
+  "kalshi_events": 97,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "17",
-    "7",
-    "8",
-    "23",
-    "35"
+    "34",
+    "132",
+    "138"
   ],
   "fixture_sample": {
-    "fixtureId": "id1000002371945466",
-    "participant1Id": 2686,
-    "participant2Id": 2713,
-    "sportId": 10,
-    "tournamentId": 23,
-    "seasonId": 140782,
+    "fixtureId": "id1100013273719888",
+    "participant1Id": 3437,
+    "participant2Id": 3420,
+    "sportId": 11,
+    "tournamentId": 132,
+    "seasonId": 142074,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-14T17:30:00.000Z",
+    "startTime": "2026-12-15T00:00:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-12-12T01:01:58.547Z",
+    "updatedAt": "2026-12-14T00:05:24.609Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "101905",
-      "102176",
-      "10803",
-      "10490",
-      "102240",
-      "101555",
-      "10598",
-      "10164",
-      "10172",
-      "10799"
+      "111588",
+      "11448",
+      "119992",
+      "11184",
+      "113102",
+      "111418",
+      "11506",
+      "11474",
+      "11222",
+      "111444"
     ]
   },
-  "oddspapi_used_this_month": 81,
+  "oddspapi_used_this_month": 82,
+  "sans_cotes": 42,
   "best_arb": {
-    "match": "Barcelona vs Real Sociedad",
-    "margin": -0.0158,
+    "match": "Philadelphia vs Orlando",
+    "margin": -0.0408,
     "legs": [
-      "Kalshi NON « Real Sociedad » à 0.96 $",
-      "Kalshi OUI « Real Sociedad » à 0.05 $"
+      "bet365 « Orlando » @ 2.20",
+      "Kalshi OUI « Philadelphia » à 0.56 $"
     ]
   }
 }
