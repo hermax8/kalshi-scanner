@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-15T07:01:00Z",
+  "time": "2026-12-15T11:00:43Z",
   "kalshi_series": {
     "KXEPLGAME": 23,
     "KXUCLGAME": 0,
@@ -13,58 +13,54 @@
     "KXEUROLEAGUEGAME": 20
   },
   "errors": [],
-  "unmatched": [
-    "Mainz vs FC Köln (2026-12-19) ≠ FSV Mainz vs 1. FC Cologne / AC Milan vs Como 1907 / Venezia FC vs AC Monza"
-  ],
-  "matched": 48,
-  "fixtures": 96,
+  "unmatched": [],
+  "matched": 10,
+  "fixtures": 23,
   "opportunities": 0,
   "kalshi_events": 102,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "17",
-    "7",
-    "8",
-    "23",
-    "35"
+    "34",
+    "132",
+    "138"
   ],
   "fixture_sample": {
-    "fixtureId": "id1000002371945492",
-    "participant1Id": 2801,
-    "participant2Id": 2699,
-    "sportId": 10,
-    "tournamentId": 23,
-    "seasonId": 140782,
+    "fixtureId": "id1100013873263260",
+    "participant1Id": 6655,
+    "participant2Id": 6662,
+    "sportId": 11,
+    "tournamentId": 138,
+    "seasonId": 143460,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-18T17:30:00.000Z",
+    "startTime": "2026-12-15T17:00:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-11-24T18:45:24.639Z",
+    "updatedAt": "2026-11-23T15:02:05.285Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "10831",
-      "10592",
-      "10799",
-      "1014",
-      "10143",
-      "1084",
-      "101902",
-      "104",
-      "101",
-      "10811"
+      "11610",
+      "111064",
+      "111382",
+      "114624",
+      "11440",
+      "111452",
+      "119130",
+      "114576",
+      "111592",
+      "11154"
     ]
   },
-  "oddspapi_used_this_month": 91,
+  "oddspapi_used_this_month": 92,
+  "sans_cotes": 40,
   "best_arb": {
-    "match": "Manchester City vs Hull City",
-    "margin": -0.0166,
+    "match": "ASVEL Lyon-Villeurbanne vs Virtus Bologna",
+    "margin": -0.0235,
     "legs": [
-      "Kalshi NON « Hull City » à 0.91 $",
-      "bet365 « Hull City » @ 11.00"
+      "Kalshi OUI « Virtus Bologna » à 0.78 $",
+      "Kalshi OUI « ASVEL Lyon-Villeurbanne » à 0.22 $"
     ]
-  },
-  "sans_cotes": 3
+  }
 }
