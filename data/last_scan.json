@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-15T15:00:44Z",
+  "time": "2026-12-15T19:00:43Z",
   "kalshi_series": {
     "KXEPLGAME": 23,
     "KXUCLGAME": 0,
@@ -14,57 +14,56 @@
   },
   "errors": [],
   "unmatched": [
-    "Mainz vs FC Köln (2026-12-19) ≠ FSV Mainz vs 1. FC Cologne / AC Milan vs Como 1907 / Venezia FC vs AC Monza"
+    "BC Zalgiris Kaunas vs Maccabi Tel-Aviv (2026-12-15) ≠ Fenerbahce Istanbul vs Hapoel Tel-Aviv",
+    "KK Partizan Belgrade vs Anadolu Efes SK (2026-12-15) ≠ Panathinaikos BC vs KK Crvena zvezda Belgrade"
   ],
-  "matched": 48,
-  "fixtures": 96,
+  "matched": 8,
+  "fixtures": 21,
   "opportunities": 0,
   "kalshi_events": 102,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "17",
-    "7",
-    "8",
-    "23",
-    "35"
+    "34",
+    "132",
+    "138"
   ],
   "fixture_sample": {
-    "fixtureId": "id1000002371945492",
-    "participant1Id": 2801,
-    "participant2Id": 2699,
-    "sportId": 10,
-    "tournamentId": 23,
-    "seasonId": 140782,
+    "fixtureId": "id1100013873263258",
+    "participant1Id": 3514,
+    "participant2Id": 82179,
+    "sportId": 11,
+    "tournamentId": 138,
+    "seasonId": 143460,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-18T17:30:00.000Z",
+    "startTime": "2026-12-15T19:15:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-11-24T18:45:24.639Z",
+    "updatedAt": "2026-12-15T18:58:31.670Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "101563",
-      "106311",
-      "106339",
-      "10616",
-      "101575",
-      "1022",
-      "10827",
-      "106343",
-      "10787",
-      "105361"
+      "111066",
+      "111560",
+      "115964",
+      "116000",
+      "11414",
+      "114232",
+      "114572",
+      "114204",
+      "119130",
+      "114180"
     ]
   },
-  "oddspapi_used_this_month": 93,
+  "oddspapi_used_this_month": 94,
+  "sans_cotes": 40,
   "best_arb": {
-    "match": "Barcelona vs Real Sociedad",
-    "margin": -0.017,
+    "match": "ASVEL Lyon-Villeurbanne vs Virtus Bologna",
+    "margin": -0.0211,
     "legs": [
-      "Kalshi NON « Real Sociedad » à 0.95 $",
-      "Kalshi OUI « Real Sociedad » à 0.06 $"
+      "Kalshi OUI « Virtus Bologna » à 0.81 $",
+      "bet365 « ASVEL Lyon-Villeurbanne » @ 5.25"
     ]
-  },
-  "sans_cotes": 3
+  }
 }
