@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-16T15:00:47Z",
+  "time": "2026-12-16T19:00:52Z",
   "kalshi_series": {
     "KXEPLGAME": 30,
     "KXUCLGAME": 0,
@@ -14,57 +14,70 @@
   },
   "errors": [],
   "unmatched": [
-    "Mainz vs FC Köln (2026-12-19) ≠ FSV Mainz vs 1. FC Cologne / AC Milan vs Como 1907 / Venezia FC vs AC Monza"
+    "Los Angeles C vs Charlotte (2026-12-16) ≠ Charlotte Hornets vs LA Clippers / Minnesota Timberwolves vs Los Angeles Lakers",
+    "Dallas vs Philadelphia (2026-12-17) ≠ Brooklyn Nets vs Dallas Mavericks",
+    "Portland vs Indiana (2026-12-17) ≠ Indiana Pacers vs Golden State Warriors",
+    "Golden State vs Toronto (2026-12-18) ≠ Indiana Pacers vs Golden State Warriors / Toronto Raptors vs San Antonio Spurs",
+    "New York vs Washington (2026-12-18) ≠ Boston Celtics vs Washington Wizards / New Orleans Pelicans vs New York Knicks",
+    "Oklahoma City vs Charlotte (2026-12-18) ≠ Charlotte Hornets vs LA Clippers / Oklahoma City Thunder vs Sacramento Kings",
+    "Cleveland vs Detroit (2026-12-18) ≠ Detroit Pistons vs Phoenix Suns / Orlando Magic vs Cleveland Cavaliers",
+    "Orlando vs Brooklyn (2026-12-18) ≠ Orlando Magic vs Cleveland Cavaliers / Brooklyn Nets vs Dallas Mavericks",
+    "Utah vs Boston (2026-12-18) ≠ Boston Celtics vs Washington Wizards / Chicago Bulls vs Utah Jazz",
+    "Chicago vs San Antonio (2026-12-18) ≠ Toronto Raptors vs San Antonio Spurs / Chicago Bulls vs Utah Jazz",
+    "Houston vs Memphis (2026-12-18) ≠ Memphis Grizzlies vs Miami Heat / Houston Rockets vs Milwaukee Bucks",
+    "Los Angeles C vs Miami (2026-12-18) ≠ Memphis Grizzlies vs Miami Heat / Minnesota Timberwolves vs Los Angeles Lakers",
+    "Phoenix vs Milwaukee (2026-12-18) ≠ Detroit Pistons vs Phoenix Suns / Houston Rockets vs Milwaukee Bucks",
+    "Sacramento vs New Orleans (2026-12-18) ≠ New Orleans Pelicans vs New York Knicks / Oklahoma City Thunder vs Sacramento Kings",
+    "Besiktas JK vs KK Crvena zvezda Belgrade (2026-12-18) ≠ BC Olympiakos Piraeus vs KK Partizan Belgrade",
+    "Paris Basketball vs Baskonia Vitoria-Gasteiz (2026-12-18) ≠ ASVEL Lyon-Villeurbanne vs Dubai Basketball"
   ],
-  "matched": 48,
-  "fixtures": 96,
+  "matched": 20,
+  "fixtures": 33,
   "opportunities": 0,
   "kalshi_events": 106,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "17",
-    "7",
-    "8",
-    "23",
-    "35"
+    "34",
+    "132",
+    "138"
   ],
   "fixture_sample": {
-    "fixtureId": "id1000002371945492",
-    "participant1Id": 2801,
-    "participant2Id": 2699,
-    "sportId": 10,
-    "tournamentId": 23,
-    "seasonId": 140782,
+    "fixtureId": "id1100013873263272",
+    "participant1Id": 3508,
+    "participant2Id": 57183,
+    "sportId": 11,
+    "tournamentId": 138,
+    "seasonId": 143460,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-18T17:30:00.000Z",
+    "startTime": "2026-12-16T19:15:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-11-24T18:45:24.639Z",
+    "updatedAt": "2026-11-19T06:18:21.554Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "10811",
-      "10783",
-      "106145",
-      "102426",
-      "102420",
-      "105389",
-      "10496",
-      "102044",
-      "1076",
-      "10248"
+      "111542",
+      "11158",
+      "114256",
+      "11148",
+      "111570",
+      "113004",
+      "111440",
+      "111532",
+      "111404",
+      "1188"
     ]
   },
-  "oddspapi_used_this_month": 99,
+  "oddspapi_used_this_month": 100,
   "best_arb": {
-    "match": "Deportivo De La Coruna vs Real Madrid",
-    "margin": -0.0205,
+    "match": "Milwaukee vs Houston",
+    "margin": -0.0237,
     "legs": [
-      "Kalshi OUI « Deportivo De La Coruna » à 0.09 $",
-      "Kalshi NON « Deportivo De La Coruna » à 0.92 $"
+      "Kalshi NON « Milwaukee » à 0.89 $",
+      "Kalshi OUI « Milwaukee » à 0.12 $"
     ]
   },
-  "sans_cotes": 10
+  "sans_cotes": 11
 }
