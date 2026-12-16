@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-16T03:00:40Z",
+  "time": "2026-12-16T07:00:50Z",
   "kalshi_series": {
     "KXEPLGAME": 30,
     "KXUCLGAME": 0,
@@ -9,74 +9,62 @@
     "KXLIGUE1GAME": 0,
     "KXATPMATCH": 0,
     "KXWTAMATCH": 0,
-    "KXNBAGAME": 36,
+    "KXNBAGAME": 34,
     "KXEUROLEAGUEGAME": 13
   },
   "errors": [],
   "unmatched": [
-    "Los Angeles C vs Charlotte (2026-12-16) ≠ Charlotte Hornets vs LA Clippers / Minnesota Timberwolves vs Los Angeles Lakers",
-    "Dallas vs Philadelphia (2026-12-17) ≠ Brooklyn Nets vs Dallas Mavericks",
-    "Portland vs Indiana (2026-12-17) ≠ Portland Trail Blazers vs Denver Nuggets / Indiana Pacers vs Golden State Warriors",
-    "Atlanta vs Denver (2026-12-17) ≠ Portland Trail Blazers vs Denver Nuggets",
-    "Golden State vs Toronto (2026-12-18) ≠ Indiana Pacers vs Golden State Warriors",
-    "New York vs Washington (2026-12-18) ≠ Boston Celtics vs Washington Wizards / New Orleans Pelicans vs New York Knicks",
-    "Oklahoma City vs Charlotte (2026-12-18) ≠ Charlotte Hornets vs LA Clippers / Oklahoma City Thunder vs Sacramento Kings",
-    "Cleveland vs Detroit (2026-12-18) ≠ Detroit Pistons vs Phoenix Suns",
-    "Orlando vs Brooklyn (2026-12-18) ≠ Brooklyn Nets vs Dallas Mavericks",
-    "Utah vs Boston (2026-12-18) ≠ Boston Celtics vs Washington Wizards / Chicago Bulls vs Utah Jazz",
-    "Chicago vs San Antonio (2026-12-18) ≠ Chicago Bulls vs Utah Jazz",
-    "Houston vs Memphis (2026-12-18) ≠ Memphis Grizzlies vs Miami Heat / Houston Rockets vs Milwaukee Bucks",
-    "Los Angeles C vs Miami (2026-12-18) ≠ Memphis Grizzlies vs Miami Heat / Minnesota Timberwolves vs Los Angeles Lakers",
-    "Phoenix vs Milwaukee (2026-12-18) ≠ Detroit Pistons vs Phoenix Suns / Houston Rockets vs Milwaukee Bucks",
-    "Sacramento vs New Orleans (2026-12-18) ≠ New Orleans Pelicans vs New York Knicks / Oklahoma City Thunder vs Sacramento Kings"
+    "Mainz vs FC Köln (2026-12-19) ≠ FSV Mainz vs 1. FC Cologne / AC Milan vs Como 1907 / Venezia FC vs AC Monza"
   ],
-  "matched": 15,
-  "fixtures": 28,
+  "matched": 48,
+  "fixtures": 96,
   "opportunities": 0,
-  "kalshi_events": 108,
+  "kalshi_events": 106,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "34",
-    "132",
-    "138"
+    "17",
+    "7",
+    "8",
+    "23",
+    "35"
   ],
   "fixture_sample": {
-    "fixtureId": "id1100013273719910",
-    "participant1Id": 3414,
-    "participant2Id": 3417,
-    "sportId": 11,
-    "tournamentId": 132,
-    "seasonId": 142074,
+    "fixtureId": "id1000002371945492",
+    "participant1Id": 2801,
+    "participant2Id": 2699,
+    "sportId": 10,
+    "tournamentId": 23,
+    "seasonId": 140782,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-16T04:00:00.000Z",
+    "startTime": "2026-12-18T17:30:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-12-15T03:55:24.938Z",
+    "updatedAt": "2026-11-24T18:45:24.639Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "11266",
-      "111430",
-      "111628",
-      "11224",
-      "11620",
-      "1113610",
-      "11490",
-      "113136",
-      "113156",
-      "111456"
+      "10222",
+      "10823",
+      "10835",
+      "105389",
+      "10787",
+      "10186",
+      "102423",
+      "10302",
+      "105381",
+      "101547"
     ]
   },
-  "oddspapi_used_this_month": 96,
-  "sans_cotes": 19,
+  "oddspapi_used_this_month": 97,
   "best_arb": {
-    "match": "Sacramento vs Oklahoma City",
-    "margin": -0.0146,
+    "match": "Lecce vs Inter",
+    "margin": -0.0216,
     "legs": [
-      "Kalshi OUI « Oklahoma City » à 0.88 $",
-      "Kalshi OUI « Sacramento » à 0.12 $"
+      "Kalshi OUI « Lecce » à 0.10 $",
+      "Kalshi NON « Lecce » à 0.91 $"
     ]
-  }
+  },
+  "sans_cotes": 10
 }
