@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-16T23:00:42Z",
+  "time": "2026-12-17T03:00:43Z",
   "kalshi_series": {
     "KXEPLGAME": 30,
     "KXUCLGAME": 0,
@@ -9,62 +9,64 @@
     "KXLIGUE1GAME": 0,
     "KXATPMATCH": 0,
     "KXWTAMATCH": 0,
-    "KXNBAGAME": 37,
+    "KXNBAGAME": 39,
     "KXEUROLEAGUEGAME": 10
   },
   "errors": [],
   "unmatched": [
-    "Mainz vs FC Köln (2026-12-19) ≠ FSV Mainz vs 1. FC Cologne / AC Milan vs Como 1907 / Venezia FC vs AC Monza"
+    "Orlando vs Atlanta (2026-12-19) ≠ Denver Nuggets vs Atlanta Hawks",
+    "Chicago vs Dallas (2026-12-19) ≠ Philadelphia 76ers vs Dallas Mavericks",
+    "Los Angeles L vs Denver (2026-12-19) ≠ Denver Nuggets vs Atlanta Hawks",
+    "Besiktas JK vs KK Crvena zvezda Belgrade (2026-12-18) ≠ BC Olympiakos Piraeus vs KK Partizan Belgrade",
+    "Paris Basketball vs Baskonia Vitoria-Gasteiz (2026-12-18) ≠ ASVEL Lyon-Villeurbanne vs Dubai Basketball"
   ],
-  "matched": 48,
-  "fixtures": 96,
+  "matched": 7,
+  "fixtures": 20,
   "opportunities": 0,
-  "kalshi_events": 106,
+  "kalshi_events": 108,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "17",
-    "7",
-    "8",
-    "23",
-    "35"
+    "34",
+    "132",
+    "138"
   ],
   "fixture_sample": {
-    "fixtureId": "id1000002371945492",
-    "participant1Id": 2801,
-    "participant2Id": 2699,
-    "sportId": 10,
-    "tournamentId": 23,
-    "seasonId": 140782,
+    "fixtureId": "id1100013873263280",
+    "participant1Id": 82179,
+    "participant2Id": 6662,
+    "sportId": 11,
+    "tournamentId": 138,
+    "seasonId": 143460,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-18T17:30:00.000Z",
+    "startTime": "2026-12-17T18:00:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-11-24T18:45:24.639Z",
+    "updatedAt": "2026-12-16T11:01:46.163Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "106327",
-      "10498",
-      "102053",
-      "10783",
-      "101936",
-      "106335",
-      "10186",
-      "1014",
-      "10258",
-      "105325"
+      "116044",
+      "111398",
+      "111552",
+      "115748",
+      "111446",
+      "111064",
+      "111406",
+      "111452",
+      "118390",
+      "1118094"
     ]
   },
-  "oddspapi_used_this_month": 101,
+  "oddspapi_used_this_month": 102,
+  "sans_cotes": 37,
   "best_arb": {
-    "match": "Lecce vs Inter",
-    "margin": -0.0216,
+    "match": "Maccabi Tel-Aviv vs Fenerbahce Istanbul",
+    "margin": -0.0266,
     "legs": [
-      "Kalshi OUI « Lecce » à 0.10 $",
-      "Kalshi NON « Lecce » à 0.91 $"
+      "Kalshi OUI « Fenerbahce Istanbul » à 0.86 $",
+      "Kalshi NON « Fenerbahce Istanbul » à 0.15 $"
     ]
-  },
-  "sans_cotes": 10
+  }
 }
