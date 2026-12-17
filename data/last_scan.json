@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-17T15:00:42Z",
+  "time": "2026-12-17T19:01:06Z",
   "kalshi_series": {
     "KXEPLGAME": 30,
     "KXUCLGAME": 0,
@@ -14,57 +14,59 @@
   },
   "errors": [],
   "unmatched": [
-    "Mainz vs FC Köln (2026-12-19) ≠ FSV Mainz vs 1. FC Cologne / AC Milan vs Como 1907 / Venezia FC vs AC Monza"
+    "Portland vs Charlotte (2026-12-19) ≠ Indiana Pacers vs Portland Trail Blazers",
+    "Orlando vs Atlanta (2026-12-19) ≠ Denver Nuggets vs Atlanta Hawks",
+    "Chicago vs Dallas (2026-12-19) ≠ Philadelphia 76ers vs Dallas Mavericks",
+    "Los Angeles L vs Denver (2026-12-19) ≠ Denver Nuggets vs Atlanta Hawks",
+    "Dubai Basketball vs ASVEL Lyon-Villeurbanne (2026-12-17) ≠ Baskonia Vitoria-Gasteiz vs Paris Basketball"
   ],
-  "matched": 48,
-  "fixtures": 96,
+  "matched": 10,
+  "fixtures": 23,
   "opportunities": 0,
   "kalshi_events": 101,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "17",
-    "7",
-    "8",
-    "23",
-    "35"
+    "34",
+    "132",
+    "138"
   ],
   "fixture_sample": {
-    "fixtureId": "id1000002371945492",
-    "participant1Id": 2801,
-    "participant2Id": 2699,
-    "sportId": 10,
-    "tournamentId": 23,
-    "seasonId": 140782,
+    "fixtureId": "id1100013873263284",
+    "participant1Id": 3540,
+    "participant2Id": 3545,
+    "sportId": 11,
+    "tournamentId": 138,
+    "seasonId": 143460,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-18T17:30:00.000Z",
+    "startTime": "2026-12-17T19:45:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-12-17T00:22:08.262Z",
+    "updatedAt": "2026-11-19T06:18:21.554Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "10334",
-      "106129",
-      "106335",
-      "105389",
-      "10330",
-      "101547",
-      "10492",
-      "1058",
-      "104925",
-      "10779"
+      "115748",
+      "11398",
+      "111628",
+      "111452",
+      "11136",
+      "113394",
+      "111420",
+      "111048",
+      "111556",
+      "114196"
     ]
   },
-  "oddspapi_used_this_month": 105,
+  "oddspapi_used_this_month": 106,
   "best_arb": {
-    "match": "Barcelona vs Real Sociedad",
-    "margin": -0.017,
+    "match": "KK Partizan Belgrade vs BC Olympiakos Piraeus",
+    "margin": -0.0302,
     "legs": [
-      "Kalshi NON « Real Sociedad » à 0.95 $",
-      "Kalshi OUI « Real Sociedad » à 0.06 $"
+      "Kalshi OUI « BC Olympiakos Piraeus » à 0.82 $",
+      "Kalshi NON « BC Olympiakos Piraeus » à 0.19 $"
     ]
   },
-  "sans_cotes": 10
+  "sans_cotes": 27
 }
