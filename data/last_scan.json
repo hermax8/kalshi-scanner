@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-18T11:00:49Z",
+  "time": "2026-12-18T15:00:44Z",
   "kalshi_series": {
     "KXEPLGAME": 31,
     "KXUCLGAME": 0,
@@ -14,68 +14,56 @@
   },
   "errors": [],
   "unmatched": [
-    "Los Angeles C vs Miami (2026-12-18) ≠ Miami Heat vs LA Clippers / Minnesota Timberwolves vs Los Angeles Lakers",
-    "Portland vs Charlotte (2026-12-19) ≠ Charlotte Hornets vs Oklahoma City Thunder",
-    "Orlando vs Atlanta (2026-12-19) ≠ Brooklyn Nets vs Orlando Magic",
-    "Chicago vs Dallas (2026-12-19) ≠ San Antonio Spurs vs Chicago Bulls",
-    "Los Angeles L vs Denver (2026-12-19) ≠ Minnesota Timberwolves vs Los Angeles Lakers",
-    "Washington vs Brooklyn (2026-12-20) ≠ Washington Wizards vs New York Knicks / Brooklyn Nets vs Orlando Magic",
-    "Houston vs Toronto (2026-12-20) ≠ Toronto Raptors vs Golden State Warriors / Memphis Grizzlies vs Houston Rockets",
-    "Phoenix vs Memphis (2026-12-20) ≠ Memphis Grizzlies vs Houston Rockets / Milwaukee Bucks vs Phoenix Suns",
-    "Sacramento vs Miami (2026-12-20) ≠ Miami Heat vs LA Clippers / New Orleans Pelicans vs Sacramento Kings",
-    "Utah vs Cleveland (2026-12-20) ≠ Boston Celtics vs Utah Jazz / Detroit Pistons vs Cleveland Cavaliers",
-    "Oklahoma City vs Atlanta (2026-12-20) ≠ Charlotte Hornets vs Oklahoma City Thunder",
-    "San Antonio vs New Orleans (2026-12-20) ≠ New Orleans Pelicans vs Sacramento Kings / San Antonio Spurs vs Chicago Bulls",
-    "Detroit vs Boston (2026-12-20) ≠ Boston Celtics vs Utah Jazz / Detroit Pistons vs Cleveland Cavaliers",
-    "Golden State vs Milwaukee (2026-12-20) ≠ Toronto Raptors vs Golden State Warriors / Milwaukee Bucks vs Phoenix Suns",
-    "Indiana vs Los Angeles C (2026-12-20) ≠ Minnesota Timberwolves vs Los Angeles Lakers"
+    "Mainz vs FC Köln (2026-12-19) ≠ FSV Mainz vs 1. FC Cologne / AC Milan vs Como 1907 / Venezia FC vs AC Monza"
   ],
-  "matched": 17,
-  "fixtures": 31,
+  "matched": 48,
+  "fixtures": 96,
   "opportunities": 0,
   "kalshi_events": 103,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "34",
-    "132",
-    "138"
+    "17",
+    "7",
+    "8",
+    "23",
+    "35"
   ],
   "fixture_sample": {
-    "fixtureId": "id1100013873263286",
-    "participant1Id": 3515,
-    "participant2Id": 3580,
-    "sportId": 11,
-    "tournamentId": 138,
-    "seasonId": 143460,
+    "fixtureId": "id1000002371945492",
+    "participant1Id": 2801,
+    "participant2Id": 2699,
+    "sportId": 10,
+    "tournamentId": 23,
+    "seasonId": 140782,
     "statusId": 0,
     "hasOdds": true,
     "startTime": "2026-12-18T17:30:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-12-13T18:26:29.008Z",
+    "updatedAt": "2026-12-17T00:22:08.262Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "114188",
-      "111590",
-      "11472",
-      "115756",
-      "111594",
-      "114240",
-      "111412",
-      "113008",
-      "111400",
-      "111622"
+      "10274",
+      "101436",
+      "101042",
+      "102053",
+      "10134",
+      "101504",
+      "101764",
+      "101567",
+      "101862",
+      "10775"
     ]
   },
-  "oddspapi_used_this_month": 110,
+  "oddspapi_used_this_month": 111,
   "best_arb": {
-    "match": "Cleveland vs Detroit",
-    "margin": -0.0272,
+    "match": "Deportivo De La Coruna vs Real Madrid",
+    "margin": -0.0193,
     "legs": [
-      "Kalshi NON « Cleveland » à 0.50 $",
-      "bet365 « Cleveland » @ 2.00"
+      "Kalshi OUI « Deportivo De La Coruna » à 0.08 $",
+      "Kalshi NON « Deportivo De La Coruna » à 0.93 $"
     ]
   },
   "sans_cotes": 11
