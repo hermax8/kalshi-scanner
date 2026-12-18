@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-18T03:00:45Z",
+  "time": "2026-12-18T07:00:42Z",
   "kalshi_series": {
     "KXEPLGAME": 31,
     "KXUCLGAME": 0,
@@ -9,72 +9,62 @@
     "KXLIGUE1GAME": 0,
     "KXATPMATCH": 0,
     "KXWTAMATCH": 0,
-    "KXNBAGAME": 38,
+    "KXNBAGAME": 37,
     "KXEUROLEAGUEGAME": 6
   },
   "errors": [],
   "unmatched": [
-    "Los Angeles C vs Miami (2026-12-18) ≠ Miami Heat vs LA Clippers",
-    "Portland vs Charlotte (2026-12-19) ≠ Charlotte Hornets vs Oklahoma City Thunder",
-    "Orlando vs Atlanta (2026-12-19) ≠ Brooklyn Nets vs Orlando Magic",
-    "Chicago vs Dallas (2026-12-19) ≠ San Antonio Spurs vs Chicago Bulls",
-    "Washington vs Brooklyn (2026-12-20) ≠ Washington Wizards vs New York Knicks / Brooklyn Nets vs Orlando Magic",
-    "Houston vs Toronto (2026-12-20) ≠ Toronto Raptors vs Golden State Warriors / Memphis Grizzlies vs Houston Rockets",
-    "Phoenix vs Memphis (2026-12-20) ≠ Memphis Grizzlies vs Houston Rockets / Milwaukee Bucks vs Phoenix Suns",
-    "Sacramento vs Miami (2026-12-20) ≠ Miami Heat vs LA Clippers / New Orleans Pelicans vs Sacramento Kings",
-    "Utah vs Cleveland (2026-12-20) ≠ Boston Celtics vs Utah Jazz / Detroit Pistons vs Cleveland Cavaliers",
-    "Oklahoma City vs Atlanta (2026-12-20) ≠ Charlotte Hornets vs Oklahoma City Thunder",
-    "San Antonio vs New Orleans (2026-12-20) ≠ New Orleans Pelicans vs Sacramento Kings / San Antonio Spurs vs Chicago Bulls",
-    "Detroit vs Boston (2026-12-20) ≠ Boston Celtics vs Utah Jazz / Detroit Pistons vs Cleveland Cavaliers",
-    "Golden State vs Milwaukee (2026-12-20) ≠ Toronto Raptors vs Golden State Warriors / Milwaukee Bucks vs Phoenix Suns"
+    "Mainz vs FC Köln (2026-12-19) ≠ FSV Mainz vs 1. FC Cologne / AC Milan vs Como 1907 / Venezia FC vs AC Monza"
   ],
-  "matched": 16,
-  "fixtures": 30,
+  "matched": 48,
+  "fixtures": 96,
   "opportunities": 0,
-  "kalshi_events": 104,
+  "kalshi_events": 103,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "34",
-    "132",
-    "138"
+    "17",
+    "7",
+    "8",
+    "23",
+    "35"
   ],
   "fixture_sample": {
-    "fixtureId": "id1100013873263286",
-    "participant1Id": 3515,
-    "participant2Id": 3580,
-    "sportId": 11,
-    "tournamentId": 138,
-    "seasonId": 143460,
+    "fixtureId": "id1000002371945492",
+    "participant1Id": 2801,
+    "participant2Id": 2699,
+    "sportId": 10,
+    "tournamentId": 23,
+    "seasonId": 140782,
     "statusId": 0,
     "hasOdds": true,
     "startTime": "2026-12-18T17:30:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-12-13T18:26:29.008Z",
+    "updatedAt": "2026-12-17T00:22:08.262Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "115764",
-      "1194",
-      "111414",
-      "114560",
-      "114224",
-      "111536",
-      "11402",
-      "113020",
-      "111410",
-      "111062"
+      "101376",
+      "101645",
+      "10835",
+      "101372",
+      "101131",
+      "10211",
+      "10258",
+      "101448",
+      "101492",
+      "101456"
     ]
   },
-  "oddspapi_used_this_month": 108,
-  "sans_cotes": 15,
+  "oddspapi_used_this_month": 109,
   "best_arb": {
-    "match": "Utah vs Boston",
-    "margin": -0.0175,
+    "match": "Barcelona vs Real Sociedad",
+    "margin": -0.017,
     "legs": [
-      "Kalshi OUI « Boston » à 0.85 $",
-      "Kalshi OUI « Utah » à 0.15 $"
+      "Kalshi NON « Real Sociedad » à 0.95 $",
+      "Kalshi OUI « Real Sociedad » à 0.06 $"
     ]
-  }
+  },
+  "sans_cotes": 11
 }
