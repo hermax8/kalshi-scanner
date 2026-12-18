@@ -1,83 +1,70 @@
 {
-  "time": "2026-12-18T19:01:09Z",
+  "time": "2026-12-18T23:00:45Z",
   "kalshi_series": {
     "KXEPLGAME": 31,
     "KXUCLGAME": 0,
     "KXLALIGAGAME": 10,
-    "KXSERIEAGAME": 10,
-    "KXBUNDESLIGAGAME": 9,
+    "KXSERIEAGAME": 8,
+    "KXBUNDESLIGAGAME": 8,
     "KXLIGUE1GAME": 0,
     "KXATPMATCH": 0,
     "KXWTAMATCH": 0,
-    "KXNBAGAME": 37,
-    "KXEUROLEAGUEGAME": 6
+    "KXNBAGAME": 39,
+    "KXEUROLEAGUEGAME": 0
   },
   "errors": [],
   "unmatched": [
-    "Los Angeles C vs Miami (2026-12-18) ≠ Miami Heat vs LA Clippers / Minnesota Timberwolves vs Los Angeles Lakers",
-    "Portland vs Charlotte (2026-12-19) ≠ Charlotte Hornets vs Oklahoma City Thunder",
-    "Orlando vs Atlanta (2026-12-19) ≠ Brooklyn Nets vs Orlando Magic",
-    "Chicago vs Dallas (2026-12-19) ≠ San Antonio Spurs vs Chicago Bulls",
-    "Los Angeles L vs Denver (2026-12-19) ≠ Minnesota Timberwolves vs Los Angeles Lakers",
-    "Washington vs Brooklyn (2026-12-20) ≠ Washington Wizards vs New York Knicks / Brooklyn Nets vs Orlando Magic",
-    "Houston vs Toronto (2026-12-20) ≠ Toronto Raptors vs Golden State Warriors / Memphis Grizzlies vs Houston Rockets",
-    "Phoenix vs Memphis (2026-12-20) ≠ Memphis Grizzlies vs Houston Rockets / Milwaukee Bucks vs Phoenix Suns",
-    "Sacramento vs Miami (2026-12-20) ≠ Miami Heat vs LA Clippers / New Orleans Pelicans vs Sacramento Kings",
-    "Utah vs Cleveland (2026-12-20) ≠ Boston Celtics vs Utah Jazz / Detroit Pistons vs Cleveland Cavaliers",
-    "Oklahoma City vs Atlanta (2026-12-20) ≠ Charlotte Hornets vs Oklahoma City Thunder",
-    "San Antonio vs New Orleans (2026-12-20) ≠ New Orleans Pelicans vs Sacramento Kings / San Antonio Spurs vs Chicago Bulls",
-    "Detroit vs Boston (2026-12-20) ≠ Boston Celtics vs Utah Jazz / Detroit Pistons vs Cleveland Cavaliers",
-    "Golden State vs Milwaukee (2026-12-20) ≠ Toronto Raptors vs Golden State Warriors / Milwaukee Bucks vs Phoenix Suns",
-    "Indiana vs Los Angeles C (2026-12-20) ≠ Minnesota Timberwolves vs Los Angeles Lakers",
-    "KK Partizan Belgrade vs BC Olympiakos Piraeus (2026-12-18) ≠ KK Crvena zvezda Belgrade vs Besiktas JK"
+    "Mainz vs FC Köln (2026-12-19) ≠ FSV Mainz vs 1. FC Cologne / AC Milan vs Como 1907 / Venezia FC vs AC Monza"
   ],
-  "matched": 14,
-  "fixtures": 28,
+  "matched": 45,
+  "fixtures": 93,
   "opportunities": 0,
-  "kalshi_events": 103,
+  "kalshi_events": 96,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "34",
-    "132",
-    "138"
+    "17",
+    "7",
+    "8",
+    "23",
+    "35"
   ],
   "fixture_sample": {
-    "fixtureId": "id1100013873263290",
-    "participant1Id": 57183,
-    "participant2Id": 6678,
-    "sportId": 11,
-    "tournamentId": 138,
-    "seasonId": 143460,
+    "fixtureId": "id1000001772221500",
+    "participant1Id": 50,
+    "participant2Id": 39,
+    "sportId": 10,
+    "tournamentId": 17,
+    "seasonId": 140756,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-18T19:30:00.000Z",
+    "startTime": "2026-12-19T12:30:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-11-19T06:18:21.554Z",
+    "updatedAt": "2026-12-18T01:01:52.051Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "111404",
-      "114640",
-      "118366",
-      "111596",
-      "111054",
-      "111536",
-      "11134",
-      "111606",
-      "11404",
-      "111462"
+      "101288",
+      "10791",
+      "101239",
+      "10308",
+      "10835",
+      "10240",
+      "101022",
+      "10312",
+      "10184",
+      "101135"
     ]
   },
-  "oddspapi_used_this_month": 112,
+  "oddspapi_used_this_month": 113,
   "best_arb": {
-    "match": "Besiktas JK vs KK Crvena zvezda Belgrade",
-    "margin": -0.0117,
+    "match": "Barcelona vs Real Sociedad",
+    "margin": -0.017,
     "legs": [
-      "Kalshi OUI « KK Crvena zvezda Belgrade » à 0.80 $",
-      "bet365 « Besiktas JK » @ 5.25"
+      "Kalshi NON « Real Sociedad » à 0.95 $",
+      "Kalshi OUI « Real Sociedad » à 0.06 $"
     ]
   },
-  "sans_cotes": 13
+  "sans_cotes": 11
 }
