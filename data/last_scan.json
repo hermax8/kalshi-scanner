@@ -1,9 +1,9 @@
 {
-  "time": "2026-12-19T11:01:00Z",
+  "time": "2026-12-19T15:00:44Z",
   "kalshi_series": {
-    "KXEPLGAME": 38,
+    "KXEPLGAME": 37,
     "KXUCLGAME": 0,
-    "KXLALIGAGAME": 14,
+    "KXLALIGAGAME": 13,
     "KXSERIEAGAME": 13,
     "KXBUNDESLIGAGAME": 8,
     "KXLIGUE1GAME": 5,
@@ -14,60 +14,62 @@
   },
   "errors": [],
   "unmatched": [
-    "Troyes vs Stade Rennais (2027-01-02) ≠ Stade Brest 29 vs Olympique Marseille",
-    "Oklahoma City vs Atlanta (2026-12-20) ≠ Atlanta Hawks vs Orlando Magic",
-    "Indiana vs Los Angeles C (2026-12-20) ≠ Denver Nuggets vs Los Angeles Lakers",
-    "Sacramento vs Orlando (2026-12-21) ≠ Atlanta Hawks vs Orlando Magic",
-    "Chicago vs Miami (2026-12-21) ≠ Dallas Mavericks vs Chicago Bulls",
-    "Indiana vs Los Angeles L (2026-12-21) ≠ Denver Nuggets vs Los Angeles Lakers"
+    "Leeds United vs Fulham (2026-12-19) ≠ Arsenal FC vs Manchester United",
+    "Manchester City vs Hull City (2026-12-19) ≠ Arsenal FC vs Manchester United",
+    "Arsenal vs Ipswich Town (2027-01-02) ≠ Espanyol Barcelona vs FC Barcelona",
+    "Bournemouth vs Aston Villa (2027-01-02) ≠ Villarreal CF vs Sevilla FC",
+    "Sassuolo vs Parma Calcio (2026-12-19) ≠ AS Roma vs Juventus Turin",
+    "Mainz vs FC Köln (2026-12-19) ≠ AC Milan vs Como 1907 / Venezia FC vs AC Monza"
   ],
-  "matched": 6,
-  "fixtures": 17,
-  "opportunities": 1,
-  "kalshi_events": 114,
+  "matched": 45,
+  "fixtures": 83,
+  "opportunities": 0,
+  "kalshi_events": 112,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "34",
-    "132",
-    "138"
+    "17",
+    "7",
+    "8",
+    "23",
+    "35"
   ],
   "fixture_sample": {
-    "fixtureId": "id1100013273719972",
-    "participant1Id": 3430,
-    "participant2Id": 3414,
-    "sportId": 11,
-    "tournamentId": 132,
-    "seasonId": 142074,
+    "fixtureId": "id1000000872478804",
+    "participant1Id": 2828,
+    "participant2Id": 2814,
+    "sportId": 10,
+    "tournamentId": 8,
+    "seasonId": 142176,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-19T23:00:00.000Z",
+    "startTime": "2026-12-19T15:15:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-12-19T04:25:57.797Z",
+    "updatedAt": "2026-12-19T14:56:31.048Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "113102",
-      "118446",
-      "119996",
-      "113436",
-      "1118100",
-      "114236",
-      "111612",
-      "114220",
-      "111482",
-      "111674"
+      "101034",
+      "1014",
+      "10803",
+      "105365",
+      "10764",
+      "102044",
+      "101822",
+      "10498",
+      "106161",
+      "101874"
     ]
   },
-  "oddspapi_used_this_month": 116,
+  "oddspapi_used_this_month": 117,
+  "sans_cotes": 20,
   "best_arb": {
-    "match": "Denver vs Los Angeles C",
-    "margin": 0.0136,
+    "match": "Barcelona vs Real Sociedad",
+    "margin": -0.017,
     "legs": [
-      "bet365 « Denver » @ 1.51",
-      "Kalshi NON « Denver » à 0.30 $"
+      "Kalshi NON « Real Sociedad » à 0.95 $",
+      "Kalshi OUI « Real Sociedad » à 0.06 $"
     ]
-  },
-  "sans_cotes": 29
+  }
 }
