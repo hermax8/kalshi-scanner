@@ -1,8 +1,13 @@
 {
  "oddspapi": {
   "month": "2026-12",
-  "used": 115
+  "used": 116
  },
- "alerts": {},
- "rotation": 1
+ "alerts": {
+  "arb|KXNBAGAME-26DEC21DENLAC|bet365:['p1']|kalshi:['p2']": [
+   1797678062.64966,
+   0.013592103291967037
+  ]
+ },
+ "rotation": 2
 }
