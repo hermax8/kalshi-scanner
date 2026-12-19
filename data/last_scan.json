@@ -1,70 +1,64 @@
 {
-  "time": "2026-12-18T23:00:45Z",
+  "time": "2026-12-19T03:01:03Z",
   "kalshi_series": {
-    "KXEPLGAME": 31,
+    "KXEPLGAME": 38,
     "KXUCLGAME": 0,
-    "KXLALIGAGAME": 10,
-    "KXSERIEAGAME": 8,
+    "KXLALIGAGAME": 14,
+    "KXSERIEAGAME": 13,
     "KXBUNDESLIGAGAME": 8,
-    "KXLIGUE1GAME": 0,
+    "KXLIGUE1GAME": 5,
     "KXATPMATCH": 0,
     "KXWTAMATCH": 0,
     "KXNBAGAME": 39,
-    "KXEUROLEAGUEGAME": 0
+    "KXEUROLEAGUEGAME": 5
   },
   "errors": [],
   "unmatched": [
-    "Mainz vs FC Köln (2026-12-19) ≠ FSV Mainz vs 1. FC Cologne / AC Milan vs Como 1907 / Venezia FC vs AC Monza"
+    "Troyes vs Stade Rennais (2027-01-02) ≠ Stade Brest 29 vs Olympique Marseille",
+    "Oklahoma City vs Atlanta (2026-12-20) ≠ Atlanta Hawks vs Orlando Magic",
+    "Sacramento vs Orlando (2026-12-21) ≠ Atlanta Hawks vs Orlando Magic",
+    "Chicago vs Miami (2026-12-21) ≠ Dallas Mavericks vs Chicago Bulls"
   ],
-  "matched": 45,
-  "fixtures": 93,
+  "matched": 3,
+  "fixtures": 15,
   "opportunities": 0,
-  "kalshi_events": 96,
+  "kalshi_events": 122,
   "bookmaker_this_run": "bet365",
   "tournaments_this_run": [
-    "17",
-    "7",
-    "8",
-    "23",
-    "35"
+    "34",
+    "132",
+    "138"
   ],
   "fixture_sample": {
-    "fixtureId": "id1000001772221500",
-    "participant1Id": 50,
-    "participant2Id": 39,
-    "sportId": 10,
-    "tournamentId": 17,
-    "seasonId": 140756,
+    "fixtureId": "id1100013273719974",
+    "participant1Id": 3423,
+    "participant2Id": 3437,
+    "sportId": 11,
+    "tournamentId": 132,
+    "seasonId": 142074,
     "statusId": 0,
     "hasOdds": true,
-    "startTime": "2026-12-19T12:30:00.000Z",
+    "startTime": "2026-12-20T00:00:00.000Z",
     "trueStartTime": null,
     "trueEndTime": null,
-    "updatedAt": "2026-12-18T01:01:52.051Z",
+    "updatedAt": "2026-12-19T02:20:49.436Z",
     "_books": [
       "bet365"
     ],
     "_markets": [
-      "101288",
-      "10791",
-      "101239",
-      "10308",
-      "10835",
-      "10240",
-      "101022",
-      "10312",
-      "10184",
-      "101135"
+      "111",
+      "11438",
+      "11244"
     ]
   },
-  "oddspapi_used_this_month": 113,
+  "oddspapi_used_this_month": 114,
   "best_arb": {
-    "match": "Barcelona vs Real Sociedad",
-    "margin": -0.017,
+    "match": "Stade Brest 29 vs Marseille",
+    "margin": -0.0448,
     "legs": [
-      "Kalshi NON « Real Sociedad » à 0.95 $",
-      "Kalshi OUI « Real Sociedad » à 0.06 $"
+      "Kalshi NON « Tie » à 0.75 $",
+      "Kalshi OUI « Tie » à 0.27 $"
     ]
   },
-  "sans_cotes": 11
+  "sans_cotes": 42
 }
